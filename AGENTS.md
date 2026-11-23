@@ -39,6 +39,17 @@ The goal is clarity, consistency, and strong pedagogical value.
   against the current source and the **Dark Modern** scheme. Retake any that do
   not match when working on that deck. Do not change later decks in advance.
 
+## PowerPoint Page Numbers and Punctuation
+
+- Keep the entire slide/page number visible whenever possible. Reserve its
+  footer area when placing screenshots, equations, captions, and callouts, and
+  check for overlap at every affected build step. Do not cover or clip even part
+  of the number to make new content fit
+- Do not add a trailing period to a slide bullet or callout. A single-sentence
+  bullet or callout has no terminal period. In a multi-sentence bullet or callout,
+  use periods between sentences, but omit the final trailing period. This is a
+  slide-prose convention; preserve punctuation in actual source-code captures
+
 ## PowerPoint Code Callouts: Preserve Compound Objects
 
 Treat each numbered arrow as one compound object. Use the matching callout in
@@ -96,6 +107,13 @@ of updating code, replacing screenshots, or aligning annotations.
   existing image content in place so its identity and animation targets survive.
   An overlay must not hide callouts, equations or other content, or show revised
   code at a different build step from the image it replaces.
+- Preserve the automatic first-image entrance. If an image in animation slot 0
+  appears immediately when the slide opens and is deleted/replaced, give its
+  replacement that same initial position, entrance effect, automatic trigger,
+  delay, and duration. Do not turn it into an extra click, make it permanently
+  visible without its entrance effect, or place it later in the sequence. Inspect
+  the original trigger rather than assuming With Previous and After Previous
+  are interchangeable, and verify entry from the preceding slide without clicking
 - Before editing, inspect the original slide and its builds. Record what each
   numbered callout, arrow and highlight identifies: the specific condition,
   expression, statement, output or teaching point. Use an earlier deck when the
@@ -121,11 +139,12 @@ of updating code, replacing screenshots, or aligning annotations.
   preserve all unrelated transitions and geometry. Verify the intended resulting
   sequence rather than demanding an identical object or click count.
 - Do not duplicate a section-heading comment across adjacent screenshots unless
-  the repetition has a clear teaching purpose. For example, when slide 139 teaches
-  choosing `best_m` and slide 140 teaches updating `(a, b, k)`, end slide 139 before
-  `# Update (a, b, k) ...`. Remove slide 139's arrow 7 and its associated effects;
-  keep the update comment and arrow 1 on slide 140. Do not append the comment to
-  slide 139 merely to give arrow 7 a target.
+  the repetition has a clear teaching purpose. For example, end the Chakravala
+  selection excerpt at `best_m`, before `# Update (a, b, k) ...`. Keep that comment
+  and its callout on the slide that teaches the update. Remove any redundant
+  callout and effects from the selection slide instead of retaining the comment
+  merely to give an old arrow a target. Identify these stages by their content;
+  slide numbers change when slides are combined.
 - If the instructional purpose remains ambiguous after reading the code and
   adjacent slides, report the uncertainty and ask a focused question. Do not
   invent a new meaning for a callout. Clear, justified removals within the
@@ -139,6 +158,24 @@ of updating code, replacing screenshots, or aligning annotations.
 
 ## Review Code Slides as a Teaching Sequence
 
+- Default to recommendations for clearly incorrect code or confirmed mismatches
+  between the current source and slide screenshots. Do not treat a code/deck
+  synchronization task as permission to add explanatory prose, rewrite the
+  lesson, or make unsolicited pedagogical changes. Broader editorial or layout
+  work requires the user's requested scope.
+- Preserve deliberate questions, surprising examples, withheld answers, and the
+  opportunity for students to guess, discuss, and discover an explanation.
+  An unanswered prompt is not missing documentation. Do not add an answer,
+  explanatory footer, hint, or advance reveal unless the user asks for it.
+  For example, highlighting n = 61 in the bounded Pell-equation search invites
+  investigation; do not append prose explaining its solution or why the search
+  misses it. A necessary factual wording correction must preserve that inquiry.
+- When students must type or complete code during class, use the complete code
+  in that session's `Instructor` folder as the reference for the completed
+  example and its output. Inspect both the student starter and instructor
+  version before declaring a mismatch. Do not replace a teaching solution with
+  an incomplete starter or fill in the student's starter as a side effect of
+  synchronizing slides. Identify which version each slide is teaching.
 - Audit adjacent code slides together against the enclosing function in the
   current workspace. Give each slide a distinct teaching purpose: prerequisites,
   initialization, selection, update, result, or another coherent stage. The next
@@ -193,6 +230,28 @@ Example — instead of "The n4 test is the cure: the old (1,1)-only method misse
 third of cases, so we added it," write "Two tests detect a factor: the (1,1) test
 and the n4 test. Both are needed because each alone leaves some semiprimes
 unfactored."
+
+### Comment Punctuation
+
+- **Never end a comment with a period.** A single-line comment has no
+  terminal period, and neither does the last sentence of a longer comment.
+- In a comment of several sentences, put periods *between* the sentences,
+  but leave the final sentence without one.
+- Other closing punctuation that carries meaning, such as a question mark or
+  a closing parenthesis, stays.
+
+```python
+# Pass 1: find how deep each fraction must go to fall below TARGET_ERROR
+
+# Each line of a rich Box is a template for one horizontal rule of the
+# table. Its four characters are the left edge, the fill repeated across
+# each column, the crossing at each column divider, and the right edge.
+# This box draws a heavy rule under the header and a thin rule between
+# rows, with no outer border and no vertical lines
+```
+
+This is the same convention the slides follow for bullets and callouts. It
+applies to `#` comments, not to docstrings or to strings the code prints.
 
 ---
 
