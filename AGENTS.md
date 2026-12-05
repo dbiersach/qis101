@@ -107,6 +107,18 @@ of updating code, replacing screenshots, or aligning annotations.
   existing image content in place so its identity and animation targets survive.
   An overlay must not hide callouts, equations or other content, or show revised
   code at a different build step from the image it replaces.
+- Give each independently taught numbered red arrow its own **On Click**
+  entrance. Preserve a deliberate opening build, such as arrow 1 following
+  the code image automatically on Session 05 slide 15.
+- When a red arrow points to a red highlight rectangle, the usual sequence is
+  **Wipe Right** on the arrow-and-number group, then **Wipe Right** on the
+  rectangle. Place the rectangle immediately after the arrow in the Animation
+  Pane and set it to **After Previous** with zero delay. Match the arrow's wipe
+  duration unless the slide calls for different timing. On Session 05 slide 15,
+  arrow 3 wipes for 0.50 s, then the box around `dtype=bool` wipes for 0.50 s.
+- Replay every numbered callout through the final arrow. Pause after each
+  advance to verify that its associated highlight finishes automatically and
+  the next independent arrow waits for the next click or Right Arrow press.
 - Preserve the automatic first-image entrance. If an image in animation slot 0
   appears immediately when the slide opens and is deleted/replaced, give its
   replacement that same initial position, entrance effect, automatic trigger,
