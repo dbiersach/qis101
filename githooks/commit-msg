@@ -1,0 +1,42 @@
+#!/bin/sh
+#
+# Refuse a commit message that credits an AI assistant. GitHub reads a
+# Co-Authored-By trailer as a contribution and links it to the account that
+# owns the email address, so a single trailer naming Claude is enough to put
+# Claude in the repository's Contributors list. Messages are written as the
+# repository owner would write them, with no attribution of any kind.
+#
+# The check looks for the attribution itself, not for the words. A commit
+# that is about Claude or AI tooling may name it in the subject or body.
+#
+# Git will not run a hook directory a clone has not registered. Enable it
+# once per clone:
+#
+#     git config core.hooksPath githooks
+
+msg_file="$1"
+
+# Keep only the message text. "git commit -v" appends the diff below a
+# scissors line, and the diff may legitimately contain these patterns (this
+# hook does), so everything from the scissors line on is dropped, along with
+# git's own comment lines
+body=$(sed '/^# -\{24\} >8 -\{24\}$/,$d' "$msg_file" | grep -v '^#')
+
+patterns='co-authored-by:[[:space:]]*.*(claude|anthropic)
+noreply@anthropic\.com
+generated (with|by) .*claude
+🤖'
+
+matches=$(printf '%s\n' "$body" | grep -inE "$patterns")
+
+if [ -n "$matches" ]; then
+    echo "commit-msg: the message credits an AI assistant:" >&2
+    echo "" >&2
+    printf '%s\n' "$matches" | sed 's/^/    /' >&2
+    echo "" >&2
+    echo "Remove the attribution line(s) and commit again. See the Git" >&2
+    echo "Commits section of CLAUDE.md" >&2
+    exit 1
+fi
+
+exit 0

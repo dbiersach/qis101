@@ -255,6 +255,37 @@ applies to `#` comments, not to docstrings or to strings the code prints.
 
 ---
 
+## Git Commits: No AI Attribution
+
+Every commit message is written as the repository owner would write it,
+with no trace of the AI tool that helped produce the change. This applies to
+every assistant, not just Claude Code.
+
+- Never add a `Co-Authored-By:` trailer naming an AI assistant or carrying
+  an AI vendor's address such as `noreply@anthropic.com`. GitHub counts each
+  such trailer as a contribution and lists the AI's account under the
+  repository's Contributors, permanently, unless history is rewritten.
+- Never add a "Generated with ..." footer, a robot emoji tag, or a credit in
+  the subject or body ("AI-assisted", "with Claude's help").
+- A commit that is genuinely *about* AI tooling may name it plainly, for
+  example `Add anthropic.claude-code to the extension install scripts`.
+- The same rule applies to pull request titles and descriptions.
+
+Tools that add attribution by default must have it turned off, not merely
+overridden by instruction. For Claude Code, set in `~/.claude/settings.json`
+(user level, so it covers every repository, including new ones):
+
+```json
+"attribution": { "commit": "", "pr": "" },
+"includeCoAuthoredBy": false
+```
+
+`githooks/commit-msg` refuses any message that carries such attribution.
+Copy it into the `githooks` folder of a new repository and register the
+folder with `git config core.hooksPath githooks`.
+
+---
+
 ## File Naming
 
 - Use lowercase `snake_case` for all files.
