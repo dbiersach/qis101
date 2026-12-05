@@ -15,8 +15,8 @@ ranks = ["Deuce", "Three", "Four", "Five", "Six", "Seven",
 
 def init_deck():
     deck = np.arange(52)
-    for pos in range(52):
-        new_pos = np.random.randint(52)
+    for pos in range(51):
+        new_pos = np.random.randint(pos, 52)
         deck[pos], deck[new_pos] = deck[new_pos], deck[pos]
     return deck
 
