@@ -515,7 +515,9 @@ A notebook has no `__file__`, so it cannot use that anchor, and writing
 against the kernel's working directory, which is the folder holding the
 notebook. ``qis101.code-workspace`` pins this with
 
-    "jupyter.notebookFileRoot": "${fileDirname}"
+```json
+"jupyter.notebookFileRoot": "${fileDirname}"
+```
 
 so a bare `"ray.csv"` in a notebook means the `ray.csv` sitting next to it.
 That setting is the extension's own default; stating it in the workspace keeps
@@ -549,7 +551,9 @@ layers guard against this, and both should stay in place:
   notebooks and refuses the commit if one is missing the magic. Register
   the hook directory once per clone:
 
-      git config core.hooksPath githooks
+  ```bash
+  git config core.hooksPath githooks
+  ```
 
   Run the same check over the whole repository at any time with
   `uv run --no-project python nb_check.py`.
