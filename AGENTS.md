@@ -15,8 +15,63 @@ The goal is clarity, consistency, and strong pedagogical value.
 
 ---
 
+## PowerPoint Deck Working Files
+
+Before creating or editing any QIS101 PowerPoint deck, read and follow the
+[QIS101 Presentation Standard](<QIS101 Presentation Standard.md>), including
+its reference layouts and required visual checks. This applies to updates to
+existing session decks as well as new slides.
+
+Treat every PPTX directly in `qis101-admin/slides/` as a read-only original.
+Never edit, save over, or replace a deck in that root folder. Apply PowerPoint
+changes only to the revised PPTX in the session's subfolder of
+`qis101-admin/slides/codex_intermediate_files/`. Use the existing revised
+copy if present so the instructor's edits are preserved. If no revised copy
+exists, copy the original into that subfolder before editing. Keep pre-edit
+backups, captures, renders, and verification files in the same subfolder.
+
+During a session audit, put proposed Python and notebook changes in
+`revised_code/` inside that session's intermediate folder. Preserve source
+filenames and relative paths. Use those copies for runs and slide captures.
+Apply source changes to the course workspace only after the instructor has
+reviewed the complete audit and explicitly approved applying them there.
+Track every proposed code change in the session audit with its workspace
+path, requested behavior, review-copy path if prepared, verification, and
+approval and application status. When the instructor approves specific
+changes, compare the current workspace files with the audit baseline, apply
+only the approved edits, rerun their checks, and update the audit record.
+
+Save each completed session audit as `session_NN_audit.md` in
+`qis101-admin/slides/2026 Codex Audit/`. Begin with a linked table of contents.
+Use the same sections in each report: scope and outcome, findings, changes
+applied, verification, open recommendations, and evidence and Git history.
+
+In Findings, report PowerPoint build discrepancies in a Markdown table. Give
+the slide number, numbered arrow or Animation Pane object name, observed click
+and effect order, and the usual sequence for comparison. Use Session 05 slide
+15 as the reference for numbered red arrows and their red highlight rectangles.
+Preserve deliberate variations, as on Session 05 slides 17 and 69. If a build
+sequence has an egregious discrepancy, describe what the audience sees in the
+table and leave that sequence for the instructor to correct. Apply the other
+identified corrections within the requested audit scope and record them under
+Changes applied.
+
+When resuming the 2026 session audits, read the
+[audit handoff](<../qis101-admin/slides/2026 Codex Audit/audit_handoff.md>)
+for the report index and next session.
+
 ## Code Screenshots: Actual VS Code, Dark Modern
 
+- For audit captures, open a separate review workspace with a copy of
+  `qis101.code-workspace`. Keep the course's relative paths, dependencies
+  and relevant settings. Place the proposed source at its usual session path
+  in that copy. Keep the teaching workspace available for comparison.
+- Open the review workspace with the class VS Code profile and extensions
+  enabled. Verify the active theme, editor and terminal fonts, zoom, and
+  selected QIS101 interpreter. Run the review files the way students run
+  them. Capture code directly in the editor and output directly in the
+  integrated terminal or notebook. For timings, run both programs under the
+  same conditions and label the comparison as a measured example.
 - Use actual captures of the current source file displayed in VS Code with the
   **Dark Modern** theme. Verify the active theme and the source text before
   capturing. Do not substitute Dark 2026, VS Code Dark, or another theme.
@@ -30,6 +85,14 @@ The goal is clarity, consistency, and strong pedagogical value.
   when resuming control after a pause. Explain which application will be used;
   avoid selecting or editing source text merely to capture it. Tell the user
   when mouse and keyboard interaction is finished.
+- Close the VS Code window opened for an audit as soon as its captures are
+  complete. Preserve any windows the user already had open. Release the
+  computer-use session immediately after the last required desktop action,
+  before continuing file checks or writing the report. For the Windows
+  computer-use plugin in Node REPL, reset that REPL to release control.
+- Close presentations opened for the audit after their final verification.
+  Quit PowerPoint if it has no open presentations or slide shows, then verify
+  that the empty application exits.
 - Preserve existing compound arrows, highlights, shape IDs, equations, animation
   targets and build sequences. Move arrow-and-number groups intact and fit the
   existing highlights to the captured source; follow the callout rules below.
@@ -38,6 +101,15 @@ The goal is clarity, consistency, and strong pedagogical value.
 - As work reaches each deck after Session 04, check its source-code screenshots
   against the current source and the **Dark Modern** scheme. Retake any that do
   not match when working on that deck. Do not change later decks in advance.
+
+## PowerPoint Bullet Colors
+
+Use bold black, red, green, blue, and purple selectively for emphasis in bullet
+text. When a bullet mentions a Python variable in prose, prefer **bold blue**
+to echo its VS Code syntax highlighting. Revised Session 05 slide 24 shows
+the distinction: the full call `np.random.randint(pos, 52)` is bold purple,
+standalone `pos` is bold blue, the upper index `51` is bold red, and the
+statisticians' names are bold black.
 
 ## PowerPoint Page Numbers and Punctuation
 
@@ -163,8 +235,8 @@ of updating code, replacing screenshots, or aligning annotations.
   authorized revision do not require a separate approval merely because they
   change the number of callouts or build steps.
 - Preserve a recoverable pre-edit copy. Compare before and after renders and
-  object/build properties, and replay affected builds in PowerPoint. Check the
-  installed deck, not only a staging copy. Report the exact slides changed and
+  object/build properties, and replay affected builds in PowerPoint. Verify the
+  saved revised PPTX in the session's intermediate folder. Report the exact slides changed and
   any unresolved source-to-screenshot or annotation mismatch. Document justified
   removals and the resulting build sequence separately from accidental damage.
 
