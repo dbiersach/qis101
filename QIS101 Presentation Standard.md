@@ -9,16 +9,22 @@ This reference records Dave's preferred teaching and slide format from **Session
 | Canvas | Original PowerPoint 4:3 layout, 10 × 7.5 in. Keep its master, theme, margins, and slide numbers. |
 | Explanatory title | Slide 20 title placeholder, 32 pt, centered in the same position. Preserve its theme font and direct formatting. |
 | Explanatory body | Slide 20 body placeholder and paragraph objects: 24 pt text, inherited real PowerPoint bullet glyphs and hanging indentation, 12 pt paragraph spacing. Preserve natural multiline wrapping. Never type a `•` character into a text box. |
-| Emphasis | Use the source's bold purple `#7030A0` selectively within a sentence, as for **Hauro Yoshida** on slide 20. Normal explanatory text is dark. |
+| Emphasis | Use the source's bold purple `#7030A0` selectively within a sentence, as for **Haruo Yoshida** on slide 20. Normal explanatory text is dark. |
 | Mathematics | Display equations between the relevant explanatory bullets, centered within the body width. Use the source's native editable PowerPoint math format with Cambria Math at 24 pt. Use true typeset structures for stacked fractions, powers, and subscripts when the expression requires them. Inspect a rendered slide to confirm the viewer fallback matches. |
 | Plot/output slide | Use slide 18's plot layout. Keep the title position, green `Run` emphasis, chart region, purple short labels beneath the chart, and bottom right page number. Edit **every** inherited label to describe the new output. |
 | Page numbers | Preserve the slide-number placeholder and continue the sequence. |
 
+For code-slide titles, follow the filename, color and notebook cell conventions in [the course naming rules](AGENTS.md#file-naming). Session 03 slides 50 and 54 show the one-cell and consecutive-cell formats.
+
 ## Teaching structure
+
+Follow the [Topics and recap rules](AGENTS.md#session-topics-and-now-you-know-slides) for slide 2, each syllabus section break, and the learning outcomes immediately before the tasks.
 
 Start from a concept students already learned; introduce the new physical equation; explain what every term does; show the derivation in small causal steps; then explain what a computed curve demonstrates and when an approximation is valid. A typical explanatory slide has three substantive sentence bullets and, where useful, one centered displayed equation. Slide 20 is the model for both content density and its explanatory progression. Avoid terse labels or summary bullets that leave the mechanism for the student to guess.
 
 For a lab, refer to an actual `.ipynb` notebook's **executable code cells** and preceding Markdown cells. A `.py` script contains code sections, not Jupyter notebook cells. Cross-check cell numbers and plot descriptions against the notebook before referring to them on slides. Figures should come from the actual lab calculation and should have readable axis labels and a complete legend.
+
+For notebook lessons, follow the [code and output capture rules](AGENTS.md#teaching-from-a-jupyter-notebook) and the [screenshot acceptance rule](AGENTS.md#screenshot-acceptance-rule-for-every-qis101-deck). Check cSpell with the course dictionary before opening the source for captures, and inspect the pixels for diagnostics before publication.
 
 ## Required visual check
 
@@ -26,4 +32,4 @@ Render both the original reference slide and each new slide at the same size. Co
 
 ## Example application
 
-The revised **Session 20 - Symplectic Methods QIS101 Format.pptx** adds slides 35–47 on the Krylov–Bogoliubov van der Pol lab using slide 20's teaching layout and slide 18's plotting layout. It accompanies `krylov_bogoliubov_van_der_pol_lab.ipynb` and `krylov_bogoliubov_van_der_pol_lab.md`.
+Slides 63–85 of **Session 20 - Symplectic Methods.pptx** teach the Krylov–Bogoliubov van der Pol lab. They use the explanatory format of slide 20 and the plotting format of slide 18. Slides 71–85 use the six executable cells of `van_der_pol.ipynb`, with the starter exercise on slides 83–85. The companion derivation is in `van_der_pol.md`.

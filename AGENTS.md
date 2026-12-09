@@ -15,6 +15,94 @@ The goal is clarity, consistency, and strong pedagogical value.
 
 ---
 
+## Class administration files
+
+Store class planning records, the class roster, tracker lists and other class
+administration files only in
+`C:\Users\dbier\OneDrive - Brookhaven National Laboratory\qis101\admin`.
+
+The authoritative course syllabus is the `Detailed Syllabus` tab of
+`QIS101 2026 Detailed Syllabus.xlsx` in that administration folder.
+
+## Student exercises and instructor solutions
+
+- For code students complete or edit during class, keep the finished example
+  in the session's `Instructor` subfolder in the VS Code course workspace.
+  Insert `_instructor` immediately before `.py` or `.ipynb`, for example
+  `age_in_seconds_instructor.py`. Check the class slides for “Edit this code”
+  callouts and written instructions to change and rerun code.
+- Keep any student draft, partial solution or starter under its student
+  filename directly in the session folder, alongside the teaching examples.
+- Store each approved, fully working numbered task solution under
+  `E:\DaveB\SciComp\Courses\qis101-admin\tasks\Session NN - Session Title`.
+  Use the same `_instructor.py` or `_instructor.ipynb` convention and run
+  the solution against the assignment before filing it.
+- Put homework directions in the session's task PowerPoint. Never create,
+  store or distribute a standalone homework PDF anywhere in QIS101, including
+  topic-prefixed files such as `morse_homework.pdf`.
+  A PDF explicitly assigned as a student submission serves a different
+  purpose. For example, Task 01-01 asks students to upload their own
+  `infinite_sequence.pdf`. Preserve the requested submission format.
+- When revising a task deck, preserve its existing course title slide.
+  The usual opening identifies QIS101, the instructor and Brookhaven, and
+  shows “Tasks - Session NN” with the session topic. Follow the neighboring
+  task slides for the numbered prompt, filename, expected output, hints and
+  submission directions. Keep worked solutions separate when the deck asks
+  students to discover the result.
+- Whenever a slide needs a callout, copy the appropriate native PowerPoint
+  object and its animation from an existing QIS101 slide. Match the student
+  action. Session 06 slide 104 supplies “You must EDIT this code” for changing
+  existing code. Session 03 slide 61 supplies “You must type in this code”
+  for entering code. Session 05 slide 9 supplies “DO NOT edit this code” for
+  a demonstration. Preserve the wording, capitalization, wrapping, font, color,
+  fill, outline, size and position. Match the entrance, direction, trigger,
+  delay and duration to the reference, and replay the destination slide to
+  verify the callout and the surrounding builds.
+- Read the complete slide callout. “Edit this code” is a live exercise;
+  “DO NOT edit this code” is a demonstration. A plain “View”, “Open” or
+  “Run” title introduces the named example. Also check the surrounding
+  bullets for an explicit instruction to change a parameter and rerun it.
+  Session 20 slide 83 marks the editable van der Pol code. Slide 84 gives
+  the parameter and step-halving instructions. The completed notebook is in
+  the session’s `Instructor` folder.
+- Match instructor examples to the student's filename stem, file type,
+  teaching sequence and dependencies. Session 03's `age_in_seconds.py`
+  and `Instructor/age_in_seconds_instructor.py` show the pairing. A starter
+  may already execute successfully while leaving the central operation for
+  the student to supply.
+- In a numbered task prompt, say whether to create a file or edit a working
+  copy. Name the student file and specify the concrete numerical result,
+  plot or other output to produce. Use continuation or hint slides for
+  longer tasks. Follow the session's submission convention, commonly the
+  student's folder on the BNL QIS101 SharePoint site.
+- Consult the current session's class deck, task deck, student examples
+  and instructor solutions together when maintaining course material.
+  Record newly confirmed recurring course conventions in this file, with
+  a representative example when it clarifies how to apply the convention.
+
+## Session Topics and Now You Know slides
+
+- Open the teaching sequence on slide 2 with **Session NN – Topics**. In the
+  actual title, bold only the two-digit session number. Keep “Session”, the
+  spaced en dash and “Topics” in regular type.
+- When the Detailed Syllabus divides the lesson into parts, insert a Topics
+  slide at the start of each part. Title these slides **Session NN – Topics –
+  Part 1 of 3**, for example. Use a second spaced en dash and bold the part
+  label. Use ordinary counting numbers for the part and total. Follow the
+  subject breaks marked by horizontal rules in syllabus columns B through D.
+  The heavier rule before the tasks closes the lesson. A continuation of the
+  same Topics list can use “(cont.)” and retains the same part number.
+- Begin each Topics bullet with an active verb such as compare, consider,
+  review, declare, learn, display, understand or create. Name what students
+  will actually do with the examples in that part, in teaching order.
+- Immediately before the tasks, use **Session NN – Now You Know…** with a
+  bold two-digit number, a spaced en dash and a closing ellipsis. Summarize
+  what students learned in concrete bullets that revisit the main Topics
+  in teaching order. State results or skills in the language of the lab.
+  Use additional slides with the same title when needed for readability.
+- Session 06 slides 2, 49 and 130 show three parts. Session 05 slide 2 shows
+  the single-part title. Both decks place their recap before the assignments.
+
 ## PowerPoint Deck Working Files
 
 Before creating or editing any QIS101 PowerPoint deck, read and follow the
@@ -22,13 +110,31 @@ Before creating or editing any QIS101 PowerPoint deck, read and follow the
 its reference layouts and required visual checks. This applies to updates to
 existing session decks as well as new slides.
 
-Treat every PPTX directly in `qis101-admin/slides/` as a read-only original.
-Never edit, save over, or replace a deck in that root folder. Apply PowerPoint
-changes only to the revised PPTX in the session's subfolder of
-`qis101-admin/slides/codex_intermediate_files/`. Use the existing revised
-copy if present so the instructor's edits are preserved. If no revised copy
-exists, copy the original into that subfolder before editing. Keep pre-edit
-backups, captures, renders, and verification files in the same subfolder.
+The authoritative QIS101 class decks are the finalized PowerPoint files directly in
+`E:\DaveB\SciComp\Courses\qis101-admin\slides`. Use the root copy for class
+references and comparisons. Prepare revisions in the session's subfolder of
+`qis101-admin/slides/codex_intermediate_files/`. Start from the authoritative
+deck or an existing revision that includes subsequent instructor edits. Keep
+pre-edit backups, captures, renders and verification files in that subfolder.
+The `slides_unfinished` folder holds drafts and reference material.
+
+Keep exactly one authoritative PowerPoint per session. Use the canonical class
+filename `Session NN - Session Title.pptx` with a two-digit session number.
+An authoritative filename must never contain `Revised`. Keep version labels,
+drafts and backups in their working or archive folders.
+
+When a session deck is finalized, replace the existing canonical deck in the
+root. Publish a session's first finalized deck there under its canonical name.
+Keep exactly one matching session deck in the OneDrive slides folder. Copy the
+file from the authoritative root, with the same filename, to
+`C:\Users\dbier\OneDrive - Brookhaven National Laboratory\qis101\slides`.
+Verify that the two files have the same SHA-256 hash. Publish from the
+authoritative root to OneDrive.
+
+The authoritative course code is the Git working tree at
+`E:\DaveB\SciComp\Courses\qis101`. Use its current session folders and shared
+modules to verify slide references. The Git remote receives periodic pushes
+and can lag behind the local working tree.
 
 During a session audit, put proposed Python and notebook changes in
 `revised_code/` inside that session's intermediate folder. Preserve source
@@ -102,7 +208,53 @@ for the report index and next session.
   against the current source and the **Dark Modern** scheme. Retake any that do
   not match when working on that deck. Do not change later decks in advance.
 
+### Screenshot acceptance rule for every QIS101 deck
+
+- Every code or notebook capture must be free of VS Code diagnostics, including
+  blue cSpell squiggles, red errors, yellow warnings and inline diagnostic text.
+- Before opening a source file for screenshots, spell-check its actual code,
+  comments, docstrings and displayed filenames with the course dictionary.
+  Correct genuine misspellings. Add legitimate scientific terms, names and
+  identifiers to the repository’s `cspell.json`. Copy that current dictionary
+  to the review workspace root before opening the source there.
+- Use the class extensions and keep diagnostic decorations visible during
+  preflight and capture. Check the Problems panel for the source and inspect
+  every visible line at capture size. Resolve the cause of a diagnostic.
+  Disabling cSpell, Pylance or diagnostic drawing, dismissing a warning, or
+  covering an underline does not qualify a capture for publication.
+- Inspect each saved crop and the rendered PowerPoint slide. If a mark is
+  visible, correct its cause and recapture the affected image from VS Code.
+  Apply the same check to an existing capture before reusing it.
+
+### Teaching from a Jupyter notebook
+
+- Lead students through the numbered executable cells in teaching order.
+  Use **Open** for orientation, **View** for code inspection, **Edit** for a
+  student change and **Run** for the result. Put the actual filename and
+  two-digit cell label in the title. Use screenshots of code and actual
+  notebook outputs. Generally leave Markdown cells out of the captures.
+- Show the statement that produces each check, printed value, table or plot.
+  On the same or immediately following slide, reveal the matching result at
+  reading size. Split a long cell into excerpts at a meaningful operation.
+  Keep a student exercise’s starting output distinct from its instructor solution.
+- Use numbered red arrow groups from the SciComp101 **Session 00 - Template**
+  and native highlight rectangles around the expressions students should read.
+  Advance one independent teaching point per click. Follow an arrow with its
+  rectangle automatically. Session 21 slides 14–16 and Session 25 slides 6–10
+  illustrate the code-to-output progression.
+
 ## PowerPoint Bullet Colors
+
+Keep most bullet prose regular black. Emphasize the short word or phrase the
+student should notice when the bullet appears. Use bold black for a key term
+that needs weight alone. Use bold red (`#FF0000`), green (`#00B050`), blue
+(`#0070C0`) and purple (`#7030A0`) for selected terms or contrasts. Black
+italics or a single black underline can give a qualifier quieter emphasis.
+Let related slides use a consistent comparison, such as green for energy
+gain and red for loss. Read adjacent slides together to catch long stretches
+of plain text or overuse of one color. Choose emphasis by meaning and keep
+surrounding words plain rather than coloring every bullet or rotating colors
+by paragraph number.
 
 Use bold black, red, green, blue, and purple selectively for emphasis in bullet
 text. When a bullet mentions a Python variable in prose, prefer **bold blue**
@@ -374,6 +526,33 @@ folder with `git config core.hooksPath githooks`.
 
 - Use lowercase `snake_case` for all files.
 - File names should be **descriptive and topic-based**.
+- Use one student-facing code format per lab. When the lesson teaches numbered
+  notebook cells, supply the notebook. Add a companion script only when it
+  serves a distinct teaching purpose. An instructor solution belongs in the
+  session’s `Instructor` folder.
+- Choose the shortest plain name that clearly identifies the example. Use a
+  recognizable topic such as `van_der_pol.ipynb`. Put the full method name
+  in the lesson text. Avoid cryptic acronyms and redundant words such as
+  `lab` when the topic and extension already identify the file.
+- Before choosing a `.py` or `.ipynb` filename, check it in the actual
+  QIS101 title placeholder at the standard 32 pt. The action, a space, the
+  exact filename **including its extension**, and any notebook cell label
+  must fit on one line. Check the matching `_instructor` name too. Use the
+  rendered width as the test; shorten the name if the title wraps or shrinks.
+- A code-slide title tells students what to do, which file to find in VS Code,
+  and, for a notebook exercise, which executable cell to use. Format **Open**
+  and **View** in bold blue (`#0070C0`), **Edit** in bold red (`#FF0000`),
+  **Run** in bold green (`#00B050`) and **Check** in bold purple (`#7030A0`).
+  Set the filename and extension in regular black. In a combined action such
+  as **Edit** then **Run**, color each verb individually.
+- For a specific notebook cell, follow the filename with a regular black
+  space, en dash and space, then **Cell 01** in bold black. Match the
+  two-digit number in the notebook's code-cell comment. Markdown cells and
+  Jupyter execution counts do not determine that number. For consecutive
+  cells use **Cells 07…08**, with both endpoints padded and a single
+  ellipsis. For two nonconsecutive cells use **Cells 02 & 04** if those are
+  the cells taught. Session 03 slides 50 and 54 show the single-cell and
+  range formats. Keep the label in the title on the same line as the filename.
 
 Examples:
 
