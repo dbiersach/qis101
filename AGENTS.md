@@ -243,6 +243,27 @@ for the report index and next session.
   rectangle automatically. Session 21 slides 14–16 and Session 25 slides 6–10
   illustrate the code-to-output progression.
 
+## PowerPoint Top-Level Bullets and Titles
+
+- Use **Calibri (Body), 24 pt** for top-level body bullets. Sub-bullets follow
+  their own outline level in the course layout.
+- For most top-level bullets, use PowerPoint's **Left** alignment, **0.25″**
+  before text and a **0.25″ hanging indent**. Set paragraph spacing to **0 pt
+  before** and **12 pt after**, with **Multiple** line spacing at **0.9**.
+  Wrapped lines align with the first word of the bullet.
+- For a supporting detail or follow-up question, use a native second-level
+  round bullet in **Calibri (Body), 20 pt**. On Session 05 slides 58 and 59,
+  both the bullet and its text sit **0.5″ farther right** than at the top
+  level. Measured from the text area's left margin, the bullet is at **0.5″**
+  and the text at **0.75″**, with a **0.25″ hanging indent**. Keep left
+  alignment, **0 pt before**, **12 pt after** and **Multiple 0.9** line spacing.
+- Use black text for ordinary titles, including function names. On a slide
+  directing students to a specific script or notebook cell, color and bold the
+  action verb: blue for **Open** or **View**, red for **Edit**, green for **Run**
+  and purple for **Check**. Keep the filename and cell label black.
+- Use Session 05 slide 52, “The perfect_numbers_fast() function”, as the
+  reference for a black function title and 24 pt bullets with selective emphasis.
+
 ## PowerPoint Bullet Colors
 
 Keep most bullet prose regular black. Emphasize the short word or phrase the
@@ -285,22 +306,50 @@ of updating code, replacing screenshots, or aligning annotations.
 - Move the entire arrow-and-number group as a unit. Do not independently move,
   resize, shorten, stretch, regroup, or rebuild its children unless the user
   explicitly requests a repair of the compound object itself.
+- When a numbered red arrow approaches the right edge of a dark code
+  screenshot, move the entire arrow-and-number group horizontally until the
+  full circled number sits on one background with a visible gap to the edge.
+  Choose left or right to keep the arrow pointing to its code without covering
+  the expression. Check the drawn circle in the PowerPoint render. The arrow
+  shaft may cross the black/white border; the circle must clear it.
 - Preserve the template's arrow length, stroke, arrowhead, number font and size,
   internal spacing, text justification, margins, horizontal and vertical anchors,
   and relative positions. Do not apply generic alignment or sizing defaults.
 - Position the arrowhead tip just to the right of the last visible character on
-  the target code line, leaving a small, consistent horizontal gap. Align the tip
-  vertically with the actual visible character, not the line box, text-box center,
-  nominal baseline, or an approximate fraction of the font size. For a closing
-  parenthesis, the tip points at the vertical center of the parenthesis's bulge.
+  the target code line, leaving a small, consistent horizontal gap. For a line
+  with highlight rectangles, use the shared midpoint described below. For an
+  unboxed line, align the tip with the visible character it points to. For a
+  closing parenthesis, use the vertical center of the parenthesis's bulge.
 - Use the rendered code to check this alignment. Move the whole group to correct
   its target; do not change its internal geometry to make it fit. Resolve or report
   collisions without silently distorting the callout.
-- Center red, white, and yellow highlight rectangles vertically around the visible
-  characters of the enclosed code snippet. Nudge the rectangle up or down as
-  needed; do not center it on the line box or an assumed font baseline. Preserve
-  its size, horizontal placement, color, stroke, and other formatting unless the
-  user requests those changes too.
+- Use an unfilled rectangle with a **1 pt outline** to frame a code snippet
+  or a value in a screenshot of program output. Use white or yellow most
+  often. Red, green or purple can identify a comparison or match a related
+  callout. Leave visible space between the inside edge and every character,
+  including ascenders, descenders and punctuation. Check the PowerPoint render
+  at presentation size. On Session 05 slide 66, the two white boxes frame
+  the green `lo` and `hi` without touching either word.
+- To size a code highlight, inspect the **entire rendered source line**. Find
+  the top of its highest character and the bottom of its lowest character,
+  including parentheses, brackets and descenders outside the selected snippet.
+  Center the rectangle between those two marks and leave clearance above and
+  below the ink, allowing for the outline weight. Fit its width to the snippet.
+  On Session 05 slide 51, the box around `np.arange` clears the bottom of the
+  `g` and spans the full height of the adjacent opening parenthesis.
+- For a docstring, include the triple quotation marks when measuring the
+  line's height, even when the highlighted word is in the middle of the line.
+  Leave clearance above the quotes and below the lowest descender anywhere
+  on the line. Center every box on the midpoint of that full span, and align
+  the shaft of any arrow pointing to those boxes with their shared midpoint.
+  On Session 05 slide 67, the box around `index` spans from above the quotes
+  to below the `g` in `among`.
+- Give **every rectangle on that code line** the same height and vertical
+  midpoint. If one needs more height, enlarge them all about that midpoint.
+  Then align the red arrow's shaft and tip to the shared midpoint by moving the
+  whole arrow-and-number group as needed. Verify the heights and centers
+  numerically and check the rendered slide for clearance. Session 05 slide 39
+  shows three boxes aligned with arrow 7.
 - Preserve shape IDs, group membership, stacking order, animation targets, builds,
   and transitions. Preserve animation order, click steps, triggers, delays,
   durations, entrance/exit effects, motion paths, interactive sequences, and slide
@@ -340,6 +389,12 @@ of updating code, replacing screenshots, or aligning annotations.
   Pane and set it to **After Previous** with zero delay. Match the arrow's wipe
   duration unless the slide calls for different timing. On Session 05 slide 15,
   arrow 3 wipes for 0.50 s, then the box around `dtype=bool` wipes for 0.50 s.
+- On a Run slide, use one click for each independent point in the output.
+  When a highlight or bullet explains that point, set it to After Previous
+  so students see it while the corresponding arrow is in view. Session 05
+  slide 37 uses four clicks for four numbered arrows. Its bullets follow
+  arrows 1, 3 and 4 automatically. Arrow 2 introduces the input on its own.
+
 - Replay every numbered callout through the final arrow. Pause after each
   advance to verify that its associated highlight finishes automatically and
   the next independent arrow waits for the next click or Right Arrow press.

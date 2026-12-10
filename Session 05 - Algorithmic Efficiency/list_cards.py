@@ -2,6 +2,7 @@
 """list_cards.py"""
 
 import numpy as np
+from numpy.typing import NDArray
 
 # fmt: off
 suits = ["Clubs", "Diamonds", "Hearts", "Spades"]
@@ -11,11 +12,13 @@ ranks = ["Deuce", "Three", "Four", "Five", "Six", "Seven",
 # fmt: on
 
 
-def init_deck():
+def init_deck() -> NDArray[np.int_]:
+    """Return the card numbers in suit and rank order."""
     return np.arange(52)
 
 
-def print_deck(deck):
+def print_deck(deck: NDArray[np.int_]) -> None:
+    """Display the position, rank and suit of each card."""
     for card_pos in range(52):
         card_num = deck[card_pos]
         suit_num = card_num // 13

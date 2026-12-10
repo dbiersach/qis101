@@ -5,8 +5,10 @@ import random
 import time
 from pprint import pprint
 
+type Point = tuple[float, float]
 
-def generate_points(n, x_range, y_range):
+
+def generate_points(n: int, x_range: Point, y_range: Point) -> list[Point]:
     """Generate n random points within the given range."""
     random.seed(2022)
     return [
@@ -15,10 +17,11 @@ def generate_points(n, x_range, y_range):
     ]
 
 
-def closest_pair(points):
+def closest_pair(points: list[Point]) -> tuple[tuple[Point, Point], float]:
+    """Return the nearest two points as a pair and their Euclidean distance."""
     min_dist = float("inf")
-    closest_pair = ((0, 0), (0, 0))
-    return closest_pair, min_dist
+    best_pair = ((0.0, 0.0), (0.0, 0.0))
+    return best_pair, min_dist
 
 
 def main():

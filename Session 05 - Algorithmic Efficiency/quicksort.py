@@ -5,10 +5,9 @@ import random
 import time
 
 
-def median_of_three(values, low, high):
-    # Finds the index of the median value
-    # between the low, high, and middle elements
-    # Avoids worst-case performance on already sorted lists
+def median_of_three(values: list[int], low: int, high: int) -> int:
+    """Return the index of the median among three candidates."""
+    # Distinct ordered keys put the median at the middle index
     mid = (low + high) // 2
     x = values[low]
     y = values[mid]
@@ -29,8 +28,8 @@ def median_of_three(values, low, high):
             return mid
 
 
-def quick_sort_partition(values, low_index, high_index):
-    # Partitions a list using the median of three strategy
+def quick_sort_partition(values: list[int], low_index: int, high_index: int) -> int:
+    """Partition the list in place and return the final pivot index."""
     pivot_index = median_of_three(values, low_index, high_index)  # pivot index
     pivot_value = values[pivot_index]  # pivot value
 
@@ -51,8 +50,8 @@ def quick_sort_partition(values, low_index, high_index):
             pivot_index = low_index
 
 
-def quick_sort(values, low_index, high_index):
-    # Sorts the provided list in increasing order using the Quicksort algorithm
+def quick_sort(values: list[int], low_index: int, high_index: int) -> list[int]:
+    """Sort the interval in place. Equal keys can cause deep recursion."""
     if low_index < high_index:
         partition_index = quick_sort_partition(values, low_index, high_index)
         if partition_index > 0:

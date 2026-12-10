@@ -5,7 +5,8 @@ import random
 import time
 
 
-def bubble_sort(values):
+def bubble_sort(values: list[int]) -> list[int]:
+    """Sort the list in place by swapping adjacent values."""
     last_index = len(values) - 1
     is_sorted = False
     while not is_sorted:

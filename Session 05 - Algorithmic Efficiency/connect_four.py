@@ -2,11 +2,13 @@
 """connect_four.py"""
 
 
-def check_winner(player, board):
+def check_winner(player: int, board: list[list[int]]) -> bool:
+    """Return whether player 1 or 2 has four in a row on the 6-by-7 board."""
     return False
 
 
-def print_winner(board):
+def print_winner(board: list[list[int]]) -> None:
+    """Display the board and announce a winner if one exists."""
     print(*board, sep="\n")
     if check_winner(1, board):
         print("Player 1 wins!")

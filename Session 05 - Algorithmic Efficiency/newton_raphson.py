@@ -2,13 +2,17 @@
 """newton_raphson.py"""
 
 import timeit
+from collections.abc import Callable
 
 import numpy as np
+
+type Function = Callable[[float], float]
 
 iterations = 30
 
 
-def bisection(x):
+def bisection(x: float) -> float:
+    """Approximate a nonnegative square root using a fixed number of bisections."""
     if not np.isfinite(x) or x < 0:
         raise ValueError("Expected a finite nonnegative number")
     if x == 0:
@@ -16,7 +20,7 @@ def bisection(x):
     low, high = 0.0, max(1.0, x)
     est = (low + high) / 2
     for _ in range(iterations):
-        if est**2 < x:
+        if est < x / est:
             low = est
         else:
             high = est
@@ -24,7 +28,8 @@ def bisection(x):
     return est
 
 
-def newton_raphson(f, df, x0):
+def newton_raphson(f: Function, df: Function, x0: float) -> float:
+    """Take a fixed number of Newton steps with a nonzero derivative at each step."""
     est = x0
     for _ in range(iterations):
         est = est - f(est) / df(est)
@@ -32,15 +37,15 @@ def newton_raphson(f, df, x0):
 
 
 def main():
-    x = 1234567890123456.789
+    x = 1234567890123456.5
 
     r0 = np.sqrt(x)
     r1 = bisection(x)
     r2 = newton_raphson(lambda v: v**2 - x, lambda v: 2 * v, x / 2)
 
     print(f"            Iterations = {iterations}")
-    print(f"                     x = {x}")
-    print(f"        Actual sqrt(X) = {r0:.12f}")
+    print(f"                     x = {x:.1f}")
+    print(f"       NumPy reference = {r0:.12f}")
     print(f"     Bisection sqrt(x) = {r1:.12f}")
     print(f"Newton-Raphson sqrt(x) = {r2:.12f}")
 
@@ -51,8 +56,8 @@ def main():
         lambda: newton_raphson(lambda v: v**2 - x, lambda v: 2 * v, x / 2),
         number=trials,
     )
-    print(f"     Bisection: {t_bisection:.4f} seconds")
-    print(f"Newton-Raphson: {t_newton:.4f} seconds")
+    print(f"     Bisection ({trials} calls): {t_bisection:.4f} seconds")
+    print(f"Newton-Raphson ({trials} calls): {t_newton:.4f} seconds")
 
 
 if __name__ == "__main__":

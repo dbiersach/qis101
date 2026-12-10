@@ -6,13 +6,15 @@ import random
 import time
 
 
-def is_prime(n):
+def is_prime(n: int) -> bool:
+    """Return whether n is prime by trial division."""
+    if n < 2:
+        return False
     if n == 2:
         return True
     if n % 2 == 0:
         return False
-    else:
-        return all(n % factor != 0 for factor in range(3, int(math.sqrt(n)) + 1, 2))
+    return all(n % factor != 0 for factor in range(3, int(math.sqrt(n)) + 1, 2))
 
 
 def main():

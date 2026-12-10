@@ -7,13 +7,17 @@ import numpy as np
 from tqdm import tqdm
 
 
-def is_perfect(n):
+def is_perfect(n: int) -> bool:
+    """Return whether the positive proper divisors of n sum to n."""
+    if n < 2:
+        return False
     x = np.arange(1, n)
     factors = x[np.where(n % x == 0)]
-    return np.sum(factors) == n
+    return bool(np.sum(factors) == n)
 
 
-def perfect_numbers_slow(limit):
+def perfect_numbers_slow(limit: int) -> list[int]:
+    """Test every candidate divisor to find perfect numbers below limit."""
     found = []
     for n in tqdm(range(2, limit), desc="Slow method"):
         if is_perfect(n):
@@ -21,7 +25,8 @@ def perfect_numbers_slow(limit):
     return found
 
 
-def perfect_numbers_fast(limit):
+def perfect_numbers_fast(limit: int) -> list[int]:
+    """Pair divisors to find perfect numbers below limit."""
     found = []
     for n in tqdm(range(2, limit), desc="Fast method"):
         divisors = np.arange(2, int(np.sqrt(n)) + 1)
@@ -35,7 +40,7 @@ def perfect_numbers_fast(limit):
 
 def main():
     limit = 100_000
-    print(f"Finding Perfect numbers up to {limit:,}:")
+    print(f"Finding perfect numbers below {limit:,}:")
 
     start_time = time.perf_counter()
     found = perfect_numbers_slow(limit)

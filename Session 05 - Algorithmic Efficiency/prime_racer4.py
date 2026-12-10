@@ -6,9 +6,12 @@ import random
 import time
 
 
-def init_primes(max_n):
+def init_primes(max_n: int) -> list[int]:
+    """Build the prime divisor table for candidates up to max_n."""
+    if max_n < 4:
+        return []
     known_primes = [2]
-    for n in range(3, int(math.sqrt(max_n) + 1), 2):
+    for n in range(3, math.isqrt(max_n) + 1, 2):
         for factor in known_primes:
             if n % factor == 0:
                 break
@@ -17,13 +20,16 @@ def init_primes(max_n):
     return known_primes
 
 
-def is_prime(n, known_primes):
-    if n == 2:
-        return True
-    if n % 2 == 0:
+def is_prime(n: int, known_primes: list[int]) -> bool:
+    """Test n using sorted primes covering all factors through its square root."""
+    if n < 2:
         return False
-    else:
-        return all(n % factor != 0 for factor in known_primes)
+    for factor in known_primes:
+        if factor * factor > n:
+            break
+        if n % factor == 0:
+            return False
+    return True
 
 
 def main():
