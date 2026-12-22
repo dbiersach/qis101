@@ -604,7 +604,9 @@
         "pygments",
         "pylab",
         "Pylance",
+        "pylatexenc",
         "pylint",
+        "pymupdf",
         "pyparsing",
         "pyplot",
         "pyproject",
@@ -714,6 +716,7 @@
         "subsampled",
         "subsamples",
         "Subsampling",
+        "subshell",
         "substep",
         "substeps",
         "suptitle",
@@ -853,5 +856,7 @@
     // flagWords - list of words to be always considered incorrect
     // This is useful for offensive words and common spelling errors.
     // For example "hte" should be "the"
-    "flagWords": ["Hauro"]
+    "flagWords": [
+        "Hauro"
+    ]
 }
