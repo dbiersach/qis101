@@ -152,6 +152,12 @@ Save each completed session audit as `session_NN_audit.md` in
 Use the same sections in each report: scope and outcome, findings, changes
 applied, verification, open recommendations, and evidence and Git history.
 
+In every QIS101 audit Markdown report, put a slide-by-slide table under
+Changes applied. Give each changed slide its own row, in ascending numerical
+order. List every change to that slide and why it was made. When an audit
+continues across revisions, update the same row with each additional change.
+Record changes to code and other files separately from the slide table.
+
 In Findings, report PowerPoint build discrepancies in a Markdown table. Give
 the slide number, numbered arrow or Animation Pane object name, observed click
 and effect order, and the usual sequence for comparison. Use Session 05 slide
@@ -294,6 +300,9 @@ statisticians' names are bold black.
   bullet or callout has no terminal period. In a multi-sentence bullet or callout,
   use periods between sentences, but omit the final trailing period. This is a
   slide-prose convention; preserve punctuation in actual source-code captures
+- In QIS101 prose, use exactly one space after a sentence-ending period when
+  the next sentence continues in the same paragraph. Check across changes
+  in text formatting as well as within a single text run.
 
 ## PowerPoint Code Callouts: Preserve Compound Objects
 
@@ -323,8 +332,11 @@ of updating code, replacing screenshots, or aligning annotations.
 - Use the rendered code to check this alignment. Move the whole group to correct
   its target; do not change its internal geometry to make it fit. Resolve or report
   collisions without silently distorting the callout.
-- Use an unfilled rectangle with a **1 pt outline** to frame a code snippet
-  or a value in a screenshot of program output. Use white or yellow most
+- Use an unfilled rectangle to frame a code snippet or a value in a screenshot
+  of program output. **Prefer 1 pt. Outlines up to and including 1.5 pt are
+  acceptable.** In every QIS101 deck audit, report each such rectangle with
+  an outline **greater than 1.5 pt**. Give the slide number, PowerPoint object
+  name, highlighted code or output, and measured outline weight. Use white or yellow most
   often. Red, green or purple can identify a comparison or match a related
   callout. Leave visible space between the inside edge and every character,
   including ascenders, descenders and punctuation. Check the PowerPoint render

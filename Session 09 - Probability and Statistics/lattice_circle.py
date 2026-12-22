@@ -18,6 +18,7 @@ def lattice_points(r: int) -> int:
 def main():
     for radius in np.linspace(1000, 10000, 10, dtype=int):
         act = lattice_points(radius)
+        # Test an estimate by adding a trial correction to the area and rounding down
         est = int(np.pi * radius**2 + 2 * np.sqrt(2 * np.pi * radius))
         err = (est - act) / act
         print(
