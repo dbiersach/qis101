@@ -54,6 +54,8 @@ def plot_ratio(ax, results):
     ax.plot(x1, y1, label="BSV/PV")
 
     x2 = np.linspace(2, 20)
+    # Sampling without replacement makes the expected BSV/PV ratio
+    # 7000/6999 times this large-population reference curve
     y2 = (x2 - 1) / x2
     ax.plot(x2, y2, label=r"$\frac{n-1}{n}$")
 
@@ -73,7 +75,8 @@ def plot_ubsv(ax, results):
     y_bsv = [r[1] for r in results]  # 2nd column in results table
     ax.plot(x, y_bsv, label="BSV")
 
-    # Calculate the unbiased sample variance (UBSV) from the biased sample variance (BSV)
+    # Each point averages Bessel-corrected variances from 20,000 samples
+    # Their expectation uses the population divisor 6999, while PV uses 7000
     y_ubsv = [yv * xv / (xv - 1) for yv, xv in zip(y_bsv, x)]
     ax.plot(x, y_ubsv, label="UBSV")
 
