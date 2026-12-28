@@ -302,11 +302,18 @@ These instructions define the expected coding and documentation style for all Py
 
 The goal is clarity, consistency, and strong pedagogical value.
 
+### Private folders
+
+The class administration files, task solutions and finished decks live outside
+this public repository. `local_paths.md` in the repository root gives the full
+path of each folder named below. Git ignores that file. Read it before you work
+with any of those folders, and ask David for the path if the file is missing.
+Never copy a path from it into a tracked file.
+
 ### Class administration files
 
 Store class planning records, the class roster, tracker lists and other class
-administration files only in
-`C:\Users\dbier\OneDrive - Brookhaven National Laboratory\qis101\admin`.
+administration files only in the OneDrive `admin` folder.
 
 The authoritative course syllabus is the `Detailed Syllabus` tab of
 `QIS101 2026 Detailed Syllabus.xlsx` in that administration folder.
@@ -321,7 +328,7 @@ The authoritative course syllabus is the `Detailed Syllabus` tab of
 - Keep any student draft, partial solution or starter under its student
   filename directly in the session folder, alongside the teaching examples.
 - Store each approved, fully working numbered task solution under
-  `E:\DaveB\SciComp\Courses\qis101-admin\tasks\Session NN - Session Title`.
+  `qis101-admin/tasks/Session NN - Session Title`.
   Use the same `_instructor.py` or `_instructor.ipynb` convention and run
   the solution against the assignment before filing it.
 - Put homework directions in the session's task PowerPoint. Never create,
@@ -398,7 +405,7 @@ its reference layouts and required visual checks. This applies to updates to
 existing session decks as well as new slides.
 
 The authoritative QIS101 class decks are the finalized PowerPoint files directly in
-`E:\DaveB\SciComp\Courses\qis101-admin\slides`. Use the root copy for class
+`qis101-admin/slides`. Use the root copy for class
 references and comparisons. Prepare revisions in the session's subfolder of
 `qis101-admin/slides/codex_intermediate_files/`. Start from the authoritative
 deck or an existing revision that includes subsequent instructor edits. Keep
@@ -413,13 +420,13 @@ drafts and backups in their working or archive folders.
 When a session deck is finalized, replace the existing canonical deck in the
 root. Publish a session's first finalized deck there under its canonical name.
 Keep exactly one matching session deck in the OneDrive slides folder. Copy the
-file from the authoritative root, with the same filename, to
-`C:\Users\dbier\OneDrive - Brookhaven National Laboratory\qis101\slides`.
+file from the authoritative root, with the same filename, to the OneDrive
+`slides` folder.
 Verify that the two files have the same SHA-256 hash. Publish from the
 authoritative root to OneDrive.
 
-The authoritative course code is the Git working tree at
-`E:\DaveB\SciComp\Courses\qis101`. Use its current session folders and shared
+The authoritative course code is the Git working tree on David's
+computer. Use its current session folders and shared
 modules to verify slide references. The Git remote receives periodic pushes
 and can lag behind the local working tree.
 

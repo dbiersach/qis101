@@ -66,7 +66,7 @@
         "python.analysis.inlayHints.variableTypes": false,
         "python.analysis.stubPath": "",
         "python.analysis.typeCheckingMode": "standard",
-        "python.defaultInterpreterPath": "E:/DaveB/SciComp/Courses/qis101/.venv/Scripts/python.exe",
+        "python.defaultInterpreterPath": "${workspaceFolder}/../../../.venv/Scripts/python.exe",
         "python.experiments.optOutFrom": [
             "pythonTerminalEnvVarActivation"
         ],
