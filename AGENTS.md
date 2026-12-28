@@ -1,21 +1,308 @@
-# QIS101 Python and Jupyter Notebook Style Guide
+# QIS101 project rules
+
+The shared rules apply to every project David runs. The QIS101 section at the end adds to them and wins where they differ.
+
+<!-- SHARED RULES: do not edit this part here. David keeps the master copy outside this repository. Change it there first, then copy it to every project. -->
+
+## Shared rules
+
+### Writing rules for all prose
+
+Apply these rules as you draft and again before you deliver. They cover replies, reports, documentation, code comments, captions, slides, correspondence, commit messages, issues, reviews and pull requests. David should never have to ask for a style check, name a skill or run a command.
+
+They carry the full rule set of Peter Yang's [No AI slop](https://github.com/petergyang/no-ai-slop) guide and its final checks, together with the rules David's projects already share. The projects also draw on [humanizer](https://github.com/blader/humanizer) and [slop-mop](https://github.com/pliablepixels/slop-mop). Nothing needs to be installed.
+
+#### Edit or review
+
+Decide which job was asked for.
+
+- **Edit** is the default. Read the whole draft first. Identify its point and the voice traits to keep, make the smallest effective changes, run the final checks below, fix any failure and run them again. Return the full edited text or file. Put a short "What changed" section in the reply, not in the document, and explain any reorganization there.
+- **Review** applies when David asks for an audit, a scan, flags or an opinion on whether something reads as AI. Name each pattern, quote the line, say where it is and give the fix in a few words. Leave the source untouched. Do not score the draft or guess who wrote it. Separate a rule violation from a personal preference. Offer to edit afterward.
+
+Ask for the draft if it is missing. If the audience or format is unclear, ask who it is for and where it will be published. If the goal is unclear, ask what the reader should think, feel or do afterward. Ask what the core point is if you cannot find it.
+
+#### Editing principles
+
+- **Keep the writer's voice.** Notice the vocabulary, cadence, bluntness, humor, uncertainty, digressions and level of polish. Keep strong opinions, profanity, self-interruptions and honest admissions that belong to the writer. Do not make every paragraph equally tidy.
+- **Make the smallest effective edit.** Fix AI patterns, errors, repetition and unclear passages. Leave strong sentences alone even if you would phrase them differently.
+- **Lead with the point when the setup adds nothing.** Keep an aside or story that creates context, tension or character. Put a conclusion early only where that helps. Do not force every paragraph into the same shape.
+- **Keep the meaning.** Never invent a claim, example, statistic, quotation, memory or opinion. Preserve numbers, units, limits, warnings, qualifications, attributions and uncertainty. A smoother sentence must not turn a possibility into a fact. Compare the revision with the source.
+- **Open it up without dumbing it down.** Keep the substance and precision. Remove jargon, abstract nouns and tangled structure. Explain a technical term or abbreviation at first use.
+- **Use active voice and name who acts.** Say who applies a rule or what the program counts. Things do not do human verbs, and a program does not know, understand or realize anything. Describe the operation or the output.
+- **Make every sentence earn its place.** Keep "I think" or "maybe" when it expresses real doubt or the writer's rhythm.
+- **Untangle without flattening.** Split a sentence that carries several conditions or changes subject midway. Keep long spoken sentences, fragments and changes of pace that are clear and belong to the writer.
+- **Be concrete.** "The integration improved efficiency" becomes "The integration cut deploy time from 40 minutes to 4." Start with something the reader can picture, then name the principle. Never smooth a specific fact into general importance.
+- **Use the portability test.** If a sentence could move unchanged to another person, company or project, cut it or replace it with a detail specific to this one.
+- **Show the point.** Let facts, actions and consequences carry the emphasis. Do not label a point important, surprising, subtle or obvious.
+- **Make verbs do the work.** "Made a decision" becomes "decided." "Has the ability to" becomes "can." Prefer direct verbs to "comes with" or "results in."
+- **Know the job.** Settle what the piece must do and who reads it before choosing structure or words.
+- **Keep the structure unless it hurts the piece.** Preserve the writer's progression and detours.
+
+#### Words to cut
+
+Never use these in original prose: delve, foster, leverage, utilize, facilitate, empower, streamline, robust, cutting-edge, paradigm shift, game changer, this is huge, this changes everything, tapestry, realm, beacon, multifaceted, meticulous, intricate, paramount, transformative, elevate, embark, supercharge, harness, ever-evolving. Also avoid "testament."
+
+Cut these adverbs when they add nothing: just, literally, honestly, simply, actually, truly, fundamentally, importantly, crucially, inherently, inevitably. Keep one that carries emphasis, uncertainty, contrast or the writer's spoken rhythm.
+
+Cut these phrases when they delay the point: it's worth noting, it's important to note, it's important to remember, at the end of the day, when it comes to, at its core, in today's world, in the age of, in the world of, the reality is, the truth is, in terms of, with regard to, in order to, going forward, in this article, let's dive in, furthermore, in summary, as previously mentioned, as we can see. Keep an occasional phrase that belongs to the writer's voice.
+
+Exact titles, names, quotations, code, technical terms and examples of wording under review are exempt.
+
+#### Patterns to cut
+
+- **Binary contrasts.** "It's not X. It's Y" and "not just X but Y." State Y. Keep a contrast that changes the conclusion.
+- **Throat clearing.** "Here's the thing," "Let me be clear," "I'll be honest."
+- **Faux insight.** "What most people get wrong," "Here's what nobody tells you."
+- **Colon reveals.** "The best part: it learns." Write a plain sentence. Colons are for lists, labels and quotations. Use semicolons sparingly. Use sentence case after a colon unless grammar, a name, a title or code requires otherwise.
+- **Superficial analysis.** Trailing clauses such as "highlighting," "underscoring," "reflecting" or "showcasing." Give the mechanism or the consequence.
+- **Importance puffery.** "Marks a pivotal moment," "plays a vital role," "solidifies its position." State the fact.
+- **Interpretive metadiscourse.** "The key point is," "This distinction matters," "As you can see," "Note that," "It turns out," "Remember this for later," and a redundant "In other words." Delete the aside or give the supporting fact.
+- **Vouching for yourself.** "Honestly," "frankly," "to be fair," "stated plainly," "it is worth stating that." Give the reason to believe the claim.
+- **Weasel attribution.** "Experts agree," "studies show," "widely regarded as." Name the source or cut the claim. Ask if there is no source.
+- **Fake strong verbs.** "Serves as a centralized hub for" becomes "is," "has" or the actual function.
+- **Synonym cycling.** Use one name for one thing and repeat it.
+- **Negative listing.** "Not a X. Not a Y. A Z." Say Z.
+- **Dramatic fragments.** "That's it. That's the whole thing." Use complete sentences.
+- **Robotic rhythm.** Repeated sentence shapes, identical paragraphs, forced groups of three and stacked short sentences. Sentence length targets are a report, never a gate. Read the paragraph aloud and rewrite whatever you would feel awkward saying to a student.
+- **Rhetorical setups.** "What if I told you," "Think about it," "Plot twist," and questions answered at once for effect. Keep a real question or puzzle the reader can work on.
+- **Profound kickers.** Delete a closing aphorism or metaphor. Do not write a better one. End on the clearest concrete sentence, or add a plain takeaway or next action. A closing sentence that adds a consequence may stay.
+- **Recap endings.** "In conclusion," "Ultimately," "Overall," a paragraph that restates the piece, or a closing compliment such as "making it both powerful and flexible."
+- **Formatting slop.** Emoji in headings, bold scattered through sentences, lists where two sentences would read better, and headings over two sentence sections. Use paragraphs for connected explanation, numbered lists for steps and tables for comparisons.
+- **Long dashes.** Use no em dash, en dash or Unicode minus sign as punctuation. Reword the sentence or use a comma, parentheses or a new sentence. Ordinary hyphens in compounds such as "two-way" are fine. A project section may be stricter.
+
+#### Clear references and endings
+
+- Repeat a short, specific noun when "it," "this" or "that" could mean two things. "The game number lets us reopen the score" beats "This preserves the meaning of the evidence."
+- Tell events in the order they happen. Name the tool or person rather than "the setup."
+- Do not stack clauses on an abstract subject. "A good definition comes with positions that should fail it" becomes "A clear definition explicitly excludes what does not fit." "The code comes with constraints that will break it" becomes "The code will break if it violates these constraints."
+- End a sentence on a concrete noun or active verb when a trailing preposition weakens it. "This is the database that the script interfaces with" becomes "The script interfaces with this database." Keep natural expressions. Remove a clause that repeats what the main verb already says.
+- State a limitation once, where the reader needs it.
+
+#### Evidence
+
+- State established facts directly. Name the source and conditions for a comparison and spell out assumptions.
+- Keep estimates, calculations, simulations and measurements distinct.
+- Report failed and skipped checks. Never invent a result.
+
+#### Final checks
+
+Answer each with pass or fail, and fix every failure before delivery.
+
+1. Does the text keep the point, voice, examples and doubts of the writer without adding claims?
+2. Were strong sentences left alone, and is the amount cut in proportion to the actual slop?
+3. Does it open with what the reader needs while keeping setup that earns its space?
+4. Are points placed early only where that helps, without forcing every section into one shape?
+5. Does every sentence carry a concrete fact, pass the portability test and use a direct verb?
+6. Is the voice active, with human subjects where possible?
+7. Were tangled sentences fixed while clear cadence, fragments and changes of pace stayed?
+8. Are the listed words and phrases gone unless quoted or exempt?
+9. Is every pattern above gone, including contrasts, reveals, kickers, recaps, commentary and decorative formatting?
+10. Is each unsupported claim sourced or flagged?
+11. Do punctuation, headings and emphasis follow the shared rules and the project's own rules?
+12. Would the writer recognize the voice, and would it sound natural read aloud to a sharp colleague?
+13. Does the response match the job? An edit has the full text and "What changed." A review has quoted lines and short fixes, with no rewrite, score or claim about authorship.
+
+### American spelling
+
+Use American spelling in prose, comments, docstrings, names and printed output.
+
+- Write `traveled`, `canceled`, `modeled` and `labeled`, not `travelled`, `cancelled`, `modelled` and `labelled`.
+- Write `color`, `favor`, `behavior`, `neighbor`, `center`, `meter`, `defense`, `offense`, `license`, `fiber`, `liter`, `gray`, `catalog`, `analyze`, `realize`, `recognize`, `organize`, `normalize`, `initialize`, `judgment`, `toward`, `while` (not `whilst`) and `among` (not `amongst`).
+- Library identifiers, quotations, names and third party data keep their own spelling. `engine.analyse(...)` in python-chess stays as it is.
+
+### Code
+
+- Write clear, explicit and readable code. Prefer a teaching explanation to compact or clever code. Write for a student meeting the idea for the first time.
+- Avoid abstraction that does not improve understanding.
+- Use `snake_case` for modules, functions and variables, `PascalCase` for classes and `UPPER_CASE` for module constants.
+- Give Python files descriptive, topic based `snake_case` names.
+- Use type hints on reusable functions and classes with modern syntax such as `list[str]`, `tuple[np.ndarray, ...]` and `float | np.ndarray`.
+- Look for a type correct solution before suppressing a checker. Limit an unavoidable suppression to one diagnostic on one line and explain it.
+- Use NumPy style docstrings, with Parameters and Returns, for reusable functions. A short helper may have a one line docstring.
+- Use the Python version in the project's own configuration. Use `uv` to run Python and Ruff to format it where the project is set up for them.
+- Start a stand-alone command line script with `#!/usr/bin/env -S uv run python`, unless the project section says otherwise. Do not edit an existing script only to add it.
+
+### Comments in code
+
+Comments describe the code as it stands, in the present tense. The reader sees only the current version.
+
+- Never refer to an earlier version, an earlier approach or how the code used to behave.
+- Never describe a past bug or call the current code a fix, correction or improvement.
+- Do not use *now*, *again*, *still*, *no longer*, *previously*, *used to* or *the old way* to contrast with an earlier state.
+- Explain purpose, meaning or design. Do not restate the code or add decorative banners.
+- Say what the code does and why. Justify a choice by the requirement it meets, not by the alternative it replaced.
+
+End no `#` comment with a period. Put periods between the sentences of a longer comment and leave the last one without. Question marks and closing parentheses stay. Docstrings and printed strings keep normal punctuation.
+
+Instead of "The n4 test is the cure: the old (1,1)-only method missed a third of cases, so we added it," write "Two tests detect a factor: the (1,1) test and the n4 test. Both are needed because each alone leaves some semiprimes unfactored."
+
+### File Input and Output
+
+Every file a script reads or writes lives in the same folder as the script or in a folder named relative to it. A bare filename resolves against the folder where the script was launched. Anchor the path to the script, and pass `file_path` to every call that touches the file. Computing `file_path` and then passing the bare name writes to the wrong folder without an error.
+
+```python
+file_path = Path(__file__).parent / "samples.csv"
+np.savetxt(file_path, samples, fmt="%3.6f", delimiter=",")
+print(f"Saved file {file_path}")
+
+times, volts = np.genfromtxt(file_path, delimiter=",", unpack=True)
+```
+
+Print the full path when reporting a save. Resolve a path the user typed at the point where the program receives it.
+
+### Documentation and images
+
+- Describe current setup and behavior in the present tense. Leave development history to Git.
+- Before naming a saved image, check its binary signature. Match the extension to the real format, reopen the saved file, and preserve the bytes when only the extension is wrong.
+
+### Chat replies
+
+The chat panel in VS Code does not render LaTeX.
+
+- Write math as plain text: `2^n`, `P(X = 1)`, `<=`, `sqrt(2)`. Do not use `$...$` or `$$...$$`.
+- When David asks for Microsoft 365 Equation Editor source, give it in a fenced `latex` block with standard commands, balanced delimiters and no package macros.
+- Use plain paragraphs for ordinary explanations.
+- Keep real `$...$` math in the Markdown cells of notebooks, where it renders.
+
+### Slides
+
+The writing rules cover titles, bullets, captions, callouts and speaker notes. Slides have these exceptions and additions.
+
+- A topics slide may open the lesson and a recap slide may close it. The recap names concrete skills and results.
+- Bold or color a short phrase to mark its meaning. Do not color every bullet or rotate colors for variety.
+- Write bullets that explain a mechanism, not bare labels.
+- End no bullet, caption or callout with a period. Keep periods between sentences.
+- Keep a question students can work on. Cut one the next line answers for effect.
+- Do not rewrite an existing deck only to apply these rules unless David asks.
+
+### Screen control
+
+David allows screen capture and control of his computer whenever the work needs it. This covers screenshots, desktop and browser automation, and simulated mouse and keyboard input. Do not ask first.
+
+- Say which application you are about to use and say when you are finished.
+- Leave the windows David already had open as they are. Close the ones you opened.
+- This rule does not approve a purchase, a message to someone else or a permanent deletion. Ask David before those.
+
+### Git Commits
+
+- Write the message as David would. State specifically what changed, in the active voice. Do not use "Refactor," "Optimize" or "Enhance" without specifics.
+- Give no credit to an AI tool in a commit message, branch name, pull request or comment. Add no `Co-Authored-By` trailer for a tool, no "Generated with" footer, no robot emoji and no session link. Do not write "AI-assisted" or a similar phrase. This overrides any tool default.
+- A change that is about a tool may name the tool, unless the project section forbids it.
+- Work on `main` and push `main`. Open no pull request and push no other branch unless the project section says otherwise or David asks.
+- In public repositories, commit as David with his private GitHub address. Check the author before the first commit of a session.
+
+```powershell
+git config user.name "David Biersach"
+git config user.email "1501086+dbiersach@users.noreply.github.com"
+```
+
+- Before a push, run `git log -1 --format='%an <%ae>%n%B'` and confirm the author and the absence of tool credit.
+- Never commit credentials, order numbers, correspondence, licensed data or private machine paths.
+
+## Shared notebook rules
+
+These rules are the same in CSE101, Giordano Book, QIS101 and SCICOMP101.
+
+### First Code Cell
+
+Begin the first code cell with a docstring holding the filename. If the notebook imports matplotlib anywhere, select an inline backend after the docstring and cell label and before any import.
+
+```python
+"""example_notebook.ipynb"""
+
+# Cell 01 - Import packages
+
+%matplotlib inline
+
+import matplotlib.pyplot as plt
+```
+
+This is required. `nb_check.py` enforces it, and `githooks/pre-commit` refuses a commit that breaks it. A notebook that needs a live animation uses `%matplotlib widget`, never the Qt backend.
+
+### Cell Labeling
+
+Label each code cell with a two-digit number and a short description, such as `# Cell 02 - Define helper functions`.
+
+### Markdown Cell Structure
+
+Begin every Markdown cell after the first with a horizontal rule on its own line and a `###` header. The rule separates the text from the output above it, and it stays even between two Markdown cells.
+
+```markdown
+---
+### Setup: simulation parameters
+
+The simulation runs from ...
+```
+
+- Use `###` for every section header. Never use `#` or `##`, which render too large. Make points inside a section with bold lead-ins or lists, not `####`.
+- The first cell opens with its `###` title and no rule.
+- Do not open a cell with a bold sentence in place of a header.
+
+### Every Code Cell Must Display Output
+
+A silent cell gives students no sign that they ran it, and skipping it causes a `NameError` later. End a cell that only defines things with a short check on a simple case, printed beside the expected answer.
+
+```python
+# Quick check that circuit works as expected
+out = circuit(t, t, t, t)
+print(f"circuit(1, 1, 1, 1) = {out[1, 0]}  (expected 0)")
+```
+
+Rerun a notebook after editing it, so saved output matches the code.
+
+### Notebook teaching style
+
+Introduce the concept, show the implementation, run the code, then interpret the output. Break work into logical steps and explain how one leads to the next. Use Markdown cells to say what the code does, why the method is used and what the results mean. Use the aliases `np` for numpy and `plt` for `matplotlib.pyplot`.
+
+### Notebook file paths
+
+A notebook has no `__file__`. Its file names resolve against the kernel's working directory, which the workspace file pins to the notebook's folder with `"jupyter.notebookFileRoot": "${fileDirname}"`. Keep that setting, because it stops a machine setting from breaking a lab. A notebook that writes files sets the destination once and prints it.
+
+```python
+# Notebooks have no __file__, so anchor output to the working directory
+LAB_DIR = Path.cwd()
+print(f"Files will be written to {LAB_DIR}")
+```
+
+In these four projects a script keeps its data files in its own folder, so students find inputs and outputs together. `nb_check.py` and `githooks/pre-commit` enforce this.
+
+### Automatic file check
+
+The project's agent settings register a hook that runs `nb_check.py --hook` on each file the tool writes or edits. It exits 2 when a notebook lacks `%matplotlib inline` or a script names a data file relative to the working directory. The message names the file and line and shows the fix. Apply it and move on. `githooks/pre-commit` runs the same check on files written by hand.
+
+### Force the inline matplotlib backend in notebooks
+
+The environment's default backend is `qtagg`, so that standalone scripts can open an interactive plot window. Inside a notebook, `plt.show()` would open a Qt window that blocks the kernel, and the cell would never finish. The magic in the first cell travels with the notebook, and `nb_check.py` keeps a notebook from shipping without it. Keep both.
+
+Register the hooks once per clone with `git config core.hooksPath githooks`. Check the whole repository with `uv run --no-project python nb_check.py`.
+
+A VS Code setting cannot do this job. `jupyter.runStartupCommands` has application scope, so VS Code ignores it in workspace and folder files. The `machine-environment-notes` skill explains how to diagnose a cell that never finishes.
+
+### Notebooks that will not stop showing as modified
+
+`.gitattributes` sends every notebook through the `nbclean` filter, which drops the interpreter version and any cell timestamps before Git stores the file. The working copy keeps them. The checked-out file is therefore smaller than the one Jupyter saves the first time it opens the notebook, and Git reports a change from the size alone without running the filter.
+
+`git diff` prints nothing, and `git hash-object <notebook>` matches `HEAD`. To confirm the cause, compare the cached size with the size on disk.
+
+```bash
+git ls-files --debug -- "<notebook>"   # the "size:" line
+stat -c %s "<notebook>"                # Linux
+(Get-Item "<notebook>").Length         # Windows PowerShell
+```
+
+If the cached size is smaller, run `git add --renormalize .`, which records the right size and stages nothing for an unchanged notebook. `git update-index --really-refresh` does the same. It can recur after a fresh clone, a checkout, a branch switch or a new Python patch release. The command is safe at any time and is the first thing to try when a notebook you never edited appears in `git status`.
+
+<!-- END OF SHARED RULES -->
+
+## QIS101 rules
+
+Use Python 3.13. The spaced en dash in the session titles and notebook cell labels below is part of the deck format. It is the one exception to the shared rule on long dashes. The shared slide rules cover the wording of every slide.
 
 These instructions define the expected coding and documentation style for all Python scripts (`.py`) and Jupyter notebooks (`.ipynb`) in this repository.
 
 The goal is clarity, consistency, and strong pedagogical value.
 
----
-
-## General Principles
-
-- Code should be **clear, explicit, and readable**.
-- Prefer **teaching-oriented explanations** over compact or clever code.
-- Write as if the reader is a **student learning the concept for the first time**.
-- Avoid unnecessary abstraction unless it improves understanding.
-
----
-
-## Class administration files
+### Class administration files
 
 Store class planning records, the class roster, tracker lists and other class
 administration files only in
@@ -24,7 +311,7 @@ administration files only in
 The authoritative course syllabus is the `Detailed Syllabus` tab of
 `QIS101 2026 Detailed Syllabus.xlsx` in that administration folder.
 
-## Student exercises and instructor solutions
+### Student exercises and instructor solutions
 
 - For code students complete or edit during class, keep the finished example
   in the session's `Instructor` subfolder in the VS Code course workspace.
@@ -80,7 +367,7 @@ The authoritative course syllabus is the `Detailed Syllabus` tab of
   Record newly confirmed recurring course conventions in this file, with
   a representative example when it clarifies how to apply the convention.
 
-## Session Topics and Now You Know slides
+### Session Topics and Now You Know slides
 
 - Open the teaching sequence on slide 2 with **Session NN – Topics**. In the
   actual title, bold only the two-digit session number. Keep “Session”, the
@@ -103,7 +390,7 @@ The authoritative course syllabus is the `Detailed Syllabus` tab of
 - Session 06 slides 2, 49 and 130 show three parts. Session 05 slide 2 shows
   the single-part title. Both decks place their recap before the assignments.
 
-## PowerPoint Deck Working Files
+### PowerPoint Deck Working Files
 
 Before creating or editing any QIS101 PowerPoint deck, read and follow the
 [QIS101 Presentation Standard](<QIS101 Presentation Standard.md>), including
@@ -172,7 +459,7 @@ When resuming the 2026 session audits, read the
 [audit handoff](<../qis101-admin/slides/2026 Codex Audit/audit_handoff.md>)
 for the report index and next session.
 
-## Code Screenshots: Actual VS Code, Dark Modern
+### Code Screenshots: Actual VS Code, Dark Modern
 
 - For audit captures, open a separate review workspace with a copy of
   `qis101.code-workspace`. Keep the course's relative paths, dependencies
@@ -214,7 +501,7 @@ for the report index and next session.
   against the current source and the **Dark Modern** scheme. Retake any that do
   not match when working on that deck. Do not change later decks in advance.
 
-### Screenshot acceptance rule for every QIS101 deck
+#### Screenshot acceptance rule for every QIS101 deck
 
 - Every code or notebook capture must be free of VS Code diagnostics, including
   blue cSpell squiggles, red errors, yellow warnings and inline diagnostic text.
@@ -232,7 +519,7 @@ for the report index and next session.
   visible, correct its cause and recapture the affected image from VS Code.
   Apply the same check to an existing capture before reusing it.
 
-### Teaching from a Jupyter notebook
+#### Teaching from a Jupyter notebook
 
 - Lead students through the numbered executable cells in teaching order.
   Use **Open** for orientation, **View** for code inspection, **Edit** for a
@@ -249,7 +536,7 @@ for the report index and next session.
   rectangle automatically. Session 21 slides 14–16 and Session 25 slides 6–10
   illustrate the code-to-output progression.
 
-## PowerPoint Top-Level Bullets and Titles
+### PowerPoint Top-Level Bullets and Titles
 
 - Use **Calibri (Body), 24 pt** for top-level body bullets. Sub-bullets follow
   their own outline level in the course layout.
@@ -270,7 +557,7 @@ for the report index and next session.
 - Use Session 05 slide 52, “The perfect_numbers_fast() function”, as the
   reference for a black function title and 24 pt bullets with selective emphasis.
 
-## PowerPoint Bullet Colors
+### PowerPoint Bullet Colors
 
 Keep most bullet prose regular black. Emphasize the short word or phrase the
 student should notice when the bullet appears. Use bold black for a key term
@@ -290,7 +577,7 @@ the distinction: the full call `np.random.randint(pos, 52)` is bold purple,
 standalone `pos` is bold blue, the upper index `51` is bold red, and the
 statisticians' names are bold black.
 
-## PowerPoint Page Numbers and Punctuation
+### PowerPoint Page Numbers and Punctuation
 
 - Keep the entire slide/page number visible whenever possible. Reserve its
   footer area when placing screenshots, equations, captions, and callouts, and
@@ -304,7 +591,7 @@ statisticians' names are bold black.
   the next sentence continues in the same paragraph. Check across changes
   in text formatting as well as within a single text run.
 
-## PowerPoint Code Callouts: Preserve Compound Objects
+### PowerPoint Code Callouts: Preserve Compound Objects
 
 Treat each numbered arrow as one compound object. Use the matching callout in
 `Session 00 - Template.pptx` as the reference for its construction and formatting.
@@ -377,7 +664,7 @@ of updating code, replacing screenshots, or aligning annotations.
   in PowerPoint. A correct-looking screenshot alone does not verify the compound
   object's geometry or editing behavior.
 
-## Replacing Code Screenshots: Preserve Annotation Meaning and Builds
+### Replacing Code Screenshots: Preserve Annotation Meaning and Builds
 
 - Read and understand the actual source before choosing screenshot boundaries.
   Read the enclosing function or algorithm, not just isolated lines. Identify
@@ -459,7 +746,7 @@ of updating code, replacing screenshots, or aligning annotations.
   any unresolved source-to-screenshot or annotation mismatch. Document justified
   removals and the resulting build sequence separately from accidental damage.
 
-## Review Code Slides as a Teaching Sequence
+### Review Code Slides as a Teaching Sequence
 
 - Default to recommendations for clearly incorrect code or confirmed mismatches
   between the current source and slide screenshots. Do not treat a code/deck
@@ -512,84 +799,7 @@ of updating code, replacing screenshots, or aligning annotations.
   pedagogical recommendations, and capture-provenance uncertainty. A similar
   palette alone does not prove an image came from VS Code or used Dark Modern.
 
----
-
-## Code Comments
-
-Comments describe the code **as it stands now**, in the present tense. The reader
-sees only the current version, so anything about the code's past is confusing noise.
-
-- **Never refer to a prior version of the code**, an earlier approach, or how the
-  code used to behave.
-- **Never describe a past mistake or bug**, or frame the current code as a "fix,"
-  "correction," or improvement over something that came before.
-- Do not use words like *now*, *again*, *still*, *no longer*, *previously*, *used
-  to*, or *the old way* to contrast with an earlier state.
-- State what the code does and **why it is written this way**, on its own terms. If
-  a design choice needs justifying, justify it by the requirement it meets, not by
-  the alternative it replaced.
-
-Example — instead of "The n4 test is the cure: the old (1,1)-only method missed a
-third of cases, so we added it," write "Two tests detect a factor: the (1,1) test
-and the n4 test. Both are needed because each alone leaves some semiprimes
-unfactored."
-
-### Comment Punctuation
-
-- **Never end a comment with a period.** A single-line comment has no
-  terminal period, and neither does the last sentence of a longer comment.
-- In a comment of several sentences, put periods *between* the sentences,
-  but leave the final sentence without one.
-- Other closing punctuation that carries meaning, such as a question mark or
-  a closing parenthesis, stays.
-
-```python
-# Pass 1: find how deep each fraction must go to fall below TARGET_ERROR
-
-# Each line of a rich Box is a template for one horizontal rule of the
-# table. Its four characters are the left edge, the fill repeated across
-# each column, the crossing at each column divider, and the right edge.
-# This box draws a heavy rule under the header and a thin rule between
-# rows, with no outer border and no vertical lines
-```
-
-This is the same convention the slides follow for bullets and callouts. It
-applies to `#` comments, not to docstrings or to strings the code prints.
-
----
-
-## Git Commits: No AI Attribution
-
-Every commit message is written as the repository owner would write it,
-with no trace of the AI tool that helped produce the change. This applies to
-every assistant, not just Claude Code.
-
-- Never add a `Co-Authored-By:` trailer naming an AI assistant or carrying
-  an AI vendor's address such as `noreply@anthropic.com`. GitHub counts each
-  such trailer as a contribution and lists the AI's account under the
-  repository's Contributors, permanently, unless history is rewritten.
-- Never add a "Generated with ..." footer, a robot emoji tag, or a credit in
-  the subject or body ("AI-assisted", "with Claude's help").
-- A commit that is genuinely *about* AI tooling may name it plainly, for
-  example `Add anthropic.claude-code to the extension install scripts`.
-- The same rule applies to pull request titles and descriptions.
-
-Tools that add attribution by default must have it turned off, not merely
-overridden by instruction. For Claude Code, set in `~/.claude/settings.json`
-(user level, so it covers every repository, including new ones):
-
-```json
-"attribution": { "commit": "", "pr": "" },
-"includeCoAuthoredBy": false
-```
-
-`githooks/commit-msg` refuses any message that carries such attribution.
-Copy it into the `githooks` folder of a new repository and register the
-folder with `git config core.hooksPath githooks`.
-
----
-
-## File Naming
+### File Naming
 
 - Use lowercase `snake_case` for all files.
 - File names should be **descriptive and topic-based**.
@@ -627,343 +837,22 @@ Examples:
 - `quantum_circuit_intro.ipynb`
 - `qis101_utils.py`
 
----
+### Attribution settings and hook
 
-## Jupyter Notebook Structure
-
-### First Code Cell
-
-The first code cell must begin with a short docstring containing the notebook filename:
-
-```python
-"""example_notebook.ipynb"""
-```
-
-If the notebook imports matplotlib anywhere, an inline backend must be
-selected after the docstring and the cell-label comment, before any import:
-
-```python
-"""example_notebook.ipynb"""
-
-# Cell 01 - Import packages
-
-%matplotlib inline
-
-import matplotlib.pyplot as plt
-```
-
-This is required, not optional, and it must be in the **first** code cell so
-that it runs before any plot is made. Without it the kernel inherits the
-venv's `qtagg` backend, `plt.show()` opens a window that blocks the kernel,
-and the cell spins forever. A notebook that needs a live animation uses
-`%matplotlib widget` instead. `nb_check.py` enforces this, and
-`githooks/pre-commit` refuses a commit that violates it.
-
----
-
-### Cell Labeling
-
-Each code cell should be labeled with a structured comment:
-
-```python
-# Cell 01 - Import packages
-# Cell 02 - Define helper functions
-# Cell 03 - Run simulation
-```
-
-Guidelines:
-
-- Use two-digit numbering (`01`, `02`, etc.)
-- Keep descriptions short and meaningful
-
----
-
-### Markdown Cell Structure
-
-Every markdown cell after the first one in a notebook must begin with a
-horizontal rule on its own line, followed by a `###` header:
-
-```markdown
----
-### Setup: simulation parameters
-
-The simulation runs from ...
-```
-
-The rule draws a visible line between the cell and the output of the code cell
-above it, which otherwise run together in the notebook view.
-
-Header rules:
-
-- Start at `###`. Never use `#` or `##`, which render so large that a short
-  heading eats a disproportionate amount of vertical space.
-- `###` is the only level used for section headers. Sub-points inside a section
-  are made with bold lead-ins or lists, not `####`.
-- The very first cell of the notebook is the only exception to the rule: it
-  opens directly with its `###` title, since there is no output above it to
-  separate.
-- A markdown cell that follows another markdown cell still takes the rule. The
-  separator doubles as a section break, so it stays even where there is no code
-  output above it.
-
-Do not open a markdown cell with a bolded run-in sentence such as
-`**Simulation parameters.**`. Write a real `###` header instead.
-
----
-
-### Every Code Cell Must Display Output
-
-Never write a code cell that produces no visible output. A cell containing
-only imports, constants, or function definitions gives the student no feedback
-that they ran it. It is easy to skip a silent cell and then hit a `NameError`
-in the next one.
-
-When a cell exists mainly to define things, end it with a short check that
-exercises what was just defined. Call the new functions on a simple case and
-`print()` or `display()` the result next to the expected answer:
-
-```python
-# Quick check that circuit works as expected
-out = circuit(t, t, t, t)
-print(f"circuit(1, 1, 1, 1) = {out[1, 0]}  (expected 0)")
-```
-
-This doubles as a worked example and as proof the cell ran.
-
-Stale saved output is the related hazard. A cell whose code was edited but
-never rerun still shows its old result, which reads as if it passed. Rerun
-the notebook after editing it.
-
----
-
-### Markdown + Code Balance
-
-- Use markdown cells to explain:
-  - What the code does
-  - Why the method is used
-  - What the results mean
-- Keep explanations **plain, direct, and instructional**
-- Avoid overly formal or verbose writing
-
----
-
-## Python Code Style
-
-### Type Hints
-
-- Use type hints for all reusable functions and classes
-- Do not suppress type-checker diagnostics with `# pyright: ignore`, `# type: ignore`, or equivalent settings unless no viable type-correct solution exists. Investigate and verify proper typing alternatives first. If suppression is unavoidable, explain why and limit it to the specific diagnostic and line.
-- Prefer modern Python 3.13 syntax:
-
-```python
-float | np.ndarray
-list[str]
-tuple[np.ndarray, ...]
-```
-
----
-
-### Docstrings
-
-- Use **NumPy-style docstrings** for reusable functions in `.py` files
-
-Example:
-
-```python
-def compute_energy(x: np.ndarray) -> float:
-    """
-    Compute the total energy of the system.
-
-    Parameters
-    ----------
-    x : np.ndarray
-        Input state vector.
-
-    Returns
-    -------
-    float
-        Computed energy value.
-    """
-```
-
-- Short helper functions may use one-line docstrings:
-
-```python
-def square(x: float) -> float:
-    """Return x squared."""
-```
-
----
-
-## File Input and Output
-
-Every file a script reads or writes lives in the **same folder as the script
-itself**. Data written by one lab is read back by its partner in that folder,
-so a student can open any session folder and find the inputs and the outputs
-together.
-
-A bare filename does not do this. Python resolves a relative path against the
-current working directory, which is wherever the terminal happened to be when
-the script was launched. Run the same script from the repository root and the
-output lands in the repository root, where its partner script will not find
-it.
-
-Anchor the path to the script instead:
-
-```python
-file_name = "samples.csv"
-file_path = Path(__file__).parent / file_name
-np.savetxt(file_path, samples, fmt="%3.6f", delimiter=",")
-print(f"Saved file {file_path}")
-```
-
-Reading uses the same anchor, so the writer and the reader always agree:
-
-```python
-file_name = "samples.csv"
-file_path = Path(__file__).parent / file_name
-times, volts = np.genfromtxt(file_path, delimiter=",", unpack=True)
-```
-
-Two rules follow, and the second is the one that actually gets broken:
-
-- Build `file_path` from `Path(__file__).parent`, never from the bare name.
-- Pass `file_path` to **every** call that touches the file. Computing
-  `file_path` and then handing `file_name` to `np.savetxt` looks correct at a
-  glance and silently writes to the wrong folder.
-
-Print the full `file_path` rather than the bare name when reporting a save.
-A student who sees the whole path can tell at once where the file went.
-
-`nb_check.py` enforces this, and `githooks/pre-commit` refuses a commit that
-breaks it.
-
-### Notebooks
-
-A notebook has no `__file__`, so it cannot use that anchor, and writing
-`Path(__file__)` in a cell raises `NameError`. Notebook file names resolve
-against the kernel's working directory, which is the folder holding the
-notebook. ``qis101.code-workspace`` pins this with
+Turn off attribution in any tool that adds it by default. For Claude Code, set this in `~/.claude/settings.json`, which covers every repository.
 
 ```json
-"jupyter.notebookFileRoot": "${fileDirname}"
+"attribution": { "commit": "", "pr": "" },
+"includeCoAuthoredBy": false
 ```
 
-so a bare `"ray.csv"` in a notebook means the `ray.csv` sitting next to it.
-That setting is the extension's own default; stating it in the workspace keeps
-a machine-level override from breaking a lab.
+`githooks/commit-msg` refuses a message that credits an AI tool. Copy it into the `githooks` folder of a new repository and register the folder with `git config core.hooksPath githooks`. GitHub counts each `Co-Authored-By` trailer as a contribution and lists that account under Contributors until the history is rewritten.
 
-Notebooks that write files should say so plainly. Set the destination once,
-near the top, and name it in the output:
+### Reference Material Loaded On Demand
 
-```python
-# Notebooks have no __file__, so anchor output to the working directory
-LAB_DIR = Path.cwd()
-print(f"Files will be written to {LAB_DIR}")
-```
-
----
-
-## Environment Notes
-
-These are properties of the development machine, not style rules.
-
-### Force the inline matplotlib backend in notebooks
-
-The venv's default backend is `qtagg`, which hangs a Jupyter kernel. Two
-layers guard against this, and both should stay in place:
-
-- Every notebook that imports matplotlib puts `%matplotlib inline` in its
-  first code cell, right after the docstring and cell-label comment. This
-  travels with the `.ipynb` file, so it works for students on any machine.
-- `nb_check.py` enforces that rule, so a notebook cannot quietly ship
-  without it. `githooks/pre-commit` runs the check against staged
-  notebooks and refuses the commit if one is missing the magic. Register
-  the hook directory once per clone:
-
-  ```bash
-  git config core.hooksPath githooks
-  ```
-
-  Run the same check over the whole repository at any time with
-  `uv run --no-project python nb_check.py`.
-
-A VS Code setting cannot serve as the backstop here. `jupyter.runStartupCommands`
-is declared by the Jupyter extension with `"scope": "application"`, which means
-VS Code reads it only from user settings and ignores it in a workspace or folder
-file, where it renders grayed out.
-
-A notebook that needs a live animation uses `%matplotlib widget`, never the Qt
-backend. Standalone `.py` scripts are unaffected and keep their interactive Qt
-window. See `.claude/skills/machine-environment-notes/SKILL.md` for why the Qt
-backend blocks the kernel and how to diagnose a cell that never finishes.
-
-### Notebooks that will not stop showing as modified
-
-`.gitattributes` routes every `.ipynb` through the `nbclean` clean filter, which
-drops `metadata.language_info.version` and the per-cell `metadata.execution`
-timestamps on the way into the index. The working copy keeps those fields. That
-is deliberate, and it is also why a notebook can get stuck showing as modified
-when nothing about it changed.
-
-The filter has no smudge half, so the file git checks out is *smaller* than the
-file Jupyter writes back the first time the notebook is opened. Git records the
-size it checked out, sees a different size on disk, and concludes the file
-changed. It reports the notebook modified without ever running the filter to
-compare the cleaned content. Once that happens the notebook stays modified
-forever.
-
-Nothing about the filter is broken, which is what makes this so slow to
-diagnose. Every obvious check comes back innocent, because none of them go
-through the path git is skipping:
-
-- `git diff` prints nothing.
-- `git hash-object <notebook>` equals the blob in the index and in `HEAD`.
-- `git -c filter.nbclean.required=true status` raises no error, since a filter
-  that is never invoked cannot fail.
-
-Confirm it by comparing the size git cached against the size on disk:
-
-```bash
-git ls-files --debug -- "<notebook>"   # the "size:" line
-stat -c %s "<notebook>"                # Linux
-(Get-Item "<notebook>").Length         # Windows PowerShell
-```
-
-If the cached size is the smaller, cleaned size, this is it. Fix it with
-
-```bash
-git add --renormalize .
-```
-
-which runs the filter, records the right size, and stages nothing, because the
-blob it produces is the one already committed. `git update-index
---really-refresh` does the same job.
-
-It is a once-per-notebook event, not a recurring tax. In practice the only field
-written back is `language_info.version`, whose length is fixed, so the notebook
-grows by the same few bytes the first time a kernel attaches and then keeps that
-exact size on every later open. After one `git add --renormalize .` the cached
-size is the grown size and the notebook stays clean. Only a fresh clone,
-checkout, or branch switch resets it, and so does moving to a new Python patch
-release, since that changes the length of the version string.
-
-Nothing writes the per-cell `metadata.execution` timestamps here. The VS Code
-Jupyter extension does not record them, and no notebook in the repository
-carries any. `nb_clean.py` still strips them, because JupyterLab and `nbconvert
---execute` do write them, and a notebook that arrives from either would
-otherwise carry timing noise into the index.
-
-`git add --renormalize .` is safe to run at any point and is the first thing to
-try when a notebook you never edited appears in `git status`.
-
----
-
-## Reference Material Loaded On Demand
-
-Two longer references used to live in this file. They are now skills under
-`.claude/skills/`, so Claude Code loads them only when the task calls for
-them instead of on every session. Other tools should read the files directly.
+Two longer references are skills under `.claude/skills/`, so Claude Code loads
+them only when the task calls for them instead of on every session. Other tools
+should read the files directly.
 
 - `.claude/skills/office-latex/SKILL.md` - Office-compatible LaTeX for the
   Microsoft 365 Equation Editor (PowerPoint and Word), including Dirac

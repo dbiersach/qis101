@@ -35,7 +35,7 @@ if [ -n "$matches" ]; then
     printf '%s\n' "$matches" | sed 's/^/    /' >&2
     echo "" >&2
     echo "Remove the attribution line(s) and commit again. See the Git" >&2
-    echo "Commits section of CLAUDE.md" >&2
+    echo "Commits section of AGENTS.md" >&2
     exit 1
 fi
 
