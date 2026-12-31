@@ -25,3 +25,6 @@ tasks/
 
 # Working copies made while auditing a slide deck
 /.audit/
+
+# Local archive
+.archive/

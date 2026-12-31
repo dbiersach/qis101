@@ -1,55 +1,68 @@
 # Foundations of Quantum Information Science (QIS101)
 
-## Using VSCode, JupyterLab, and IBM Qiskit
+## Using VS Code, JupyterLab, and IBM Qiskit
 
 [QIS101 Slides](https://brookhavenlab.sharepoint.com/:f:/s/QIS101/IgBODKjMlnDCSLFAF7FVrMxLASDbYGwVHOfwfGlg_8bEIX4?e=HaMC2H)
 
 ## Setup
 
-Install [uv](https://docs.astral.sh/uv/), then from the project folder run:
+Install [Git](https://git-scm.com/downloads), [VS Code](https://code.visualstudio.com/)
+and [uv](https://docs.astral.sh/uv/). Open a terminal and run the commands for
+your operating system. If you already have a clone, open its folder and run
+only the last command.
 
-```sh
-uv sync
+### Windows (PowerShell)
+
+```powershell
+git clone https://github.com/dbiersach/qis101.git
+cd qis101
+powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
 
-This creates a `.venv` with everything needed. The courseware runs on Windows,
-macOS (Apple Silicon and Intel), and Linux.
+The execution policy applies only to this PowerShell session.
 
-### Git setup for contributors
+### macOS and Linux (Bash)
 
-If you will commit changes, run these two commands once from the project
-folder after cloning:
-
-```sh
-git config core.hooksPath githooks
-git config filter.nbclean.clean "uv run --quiet --no-project python nb_clean.py"
+```bash
+git clone https://github.com/dbiersach/qis101.git
+cd qis101
+bash install.sh
 ```
 
-The first registers the pre-commit hook, which runs `nb_check.py` and refuses
-a commit containing a notebook without `%matplotlib inline` or a script that
-reads or writes data files outside its own folder. The second registers the
-filter that strips the interpreter version and execution timestamps from
-notebooks as they are staged, so notebooks nobody edited do not show up as
-changed.
+On macOS, the installer also looks for VS Code in `/Applications` and
+`~/Applications` if the `code` command is missing from your path.
 
-Git never runs hooks or filters that arrive with a clone until they are
-registered locally, so skipping this step causes no errors. The checks simply
-do not run. See [nb_check vs nb_clean.md](<nb_check vs nb_clean.md>) for how
-both tools work.
+### What the installer does
 
-### Linux notes
+- Uses `uv sync --locked` to create or update `.venv` with Python 3.13 and
+  the packages in `uv.lock`. uv downloads Python if needed.
+- Checks that Jupyter can find the `python3` kernel.
+- Registers the Git hooks and the notebook filter in this clone. The filter
+  removes the interpreter version and execution timestamps from staged notebooks.
+- Checks for Python, Pylance, Python Debugger, Jupyter, Jupyter Notebook
+  Renderers, Ruff and Code Spell Checker in VS Code and installs any that
+  are missing.
 
-Standalone `.py` scripts open an interactive matplotlib window via Qt (PySide6).
-On Linux this requires:
+You can rerun the same script after pulling changes. To install only the
+Python environment, run `uv sync --locked` in the project folder.
 
-- **Ubuntu 22.04+ / Linux Mint 21+** (or another distro with glibc ≥ 2.34) so
-  `uv sync` can install PySide6.
-- The Qt `xcb` platform plugin's system library. If a script fails with
-  *"Could not load the Qt platform plugin 'xcb'"*, install it once with:
+### Try the course workspace
 
-  ```sh
-  sudo apt install libxcb-cursor0
-  ```
+Open [qis101.code-workspace](qis101.code-workspace) in VS Code.
+Open [welcome.ipynb](Session%2002%20-%20Installing%20Courseware/welcome.ipynb),
+select the Python kernel in `.venv` and choose **Run All**. The notebook
+plots a heart. The course environment includes Qiskit and Qiskit Aer.
 
-The Jupyter notebooks render plots inline and need none of the above — they run
-on any platform with no extra system packages.
+See [the notebook tools guide](nb_check%20vs%20nb_clean.md) for details
+about the pre-commit checks and the Git filter.
+
+### Linux graphics
+
+The PySide6 wheels in `uv.lock` require glibc 2.34 or later on x86-64 and
+glibc 2.39 or later on ARM64. Run `ldd --version` to check your version.
+If Qt reports that it cannot load the `xcb` platform plugin on Ubuntu or
+Linux Mint, install the cursor library with the following command.
+
+```sh
+sudo apt install libxcb-cursor0
+```
