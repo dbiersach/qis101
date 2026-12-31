@@ -20,8 +20,9 @@ wheels/
 # Tasks
 tasks/
 
-# Folder paths on David's computer, named in AGENTS.md
+# Local course references named in AGENTS.md
 /local_paths.md
+/QIS101 Presentation Standard.md
 
 # Working copies made while auditing a slide deck
 /.audit/

@@ -35,7 +35,8 @@ On macOS, the installer also looks for VS Code in `/Applications` and
 ### What the installer does
 
 - Uses `uv sync --locked` to create or update `.venv` with Python 3.13 and
-  the packages in `uv.lock`. uv downloads Python if needed.
+  the packages in `uv.lock`. uv downloads Python if needed and installs
+  PyTorch from its CPU index on Windows, macOS and Linux.
 - Checks that Jupyter can find the `python3` kernel.
 - Registers the Git hooks and the notebook filter in this clone. The filter
   removes the interpreter version and execution timestamps from staged notebooks.
@@ -52,9 +53,6 @@ Open [qis101.code-workspace](qis101.code-workspace) in VS Code.
 Open [welcome.ipynb](Session%2002%20-%20Installing%20Courseware/welcome.ipynb),
 select the Python kernel in `.venv` and choose **Run All**. The notebook
 plots a heart. The course environment includes Qiskit and Qiskit Aer.
-
-See [the notebook tools guide](nb_check%20vs%20nb_clean.md) for details
-about the pre-commit checks and the Git filter.
 
 ### Linux graphics
 

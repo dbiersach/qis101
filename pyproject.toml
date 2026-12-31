@@ -45,8 +45,6 @@ dependencies = [
     "tqdm",
     "transformers",
     "webdriver-manager",
-    # CuPy: only available on Linux and Windows x64 with CUDA 13; not on macOS
-    "cupy-cuda13x ; sys_platform == 'linux' or (sys_platform == 'win32' and platform_machine == 'AMD64')",
     "highspy>=1.13.1",
     "pyvista[all]>=0.47.1",
     "ruff==0.16.3",
@@ -54,7 +52,9 @@ dependencies = [
     "pymupdf>=1.28.0",
     "python-flint>=0.9,<0.10",
     "rich>=15.0.0",
-    "torch>=2.15.0",
+    # The macOS wheel on the CPU index has no +cpu suffix
+    "torch==2.15.0+cpu ; sys_platform != 'darwin'",
+    "torch==2.15.0 ; sys_platform == 'darwin'",
     "pykan>=0.2.8",
 ]
 
@@ -83,10 +83,7 @@ required-environments = [
 ]
 
 [tool.uv.sources]
-# PyPI carries a CUDA build of PyTorch for Linux, so Linux installs the CPU
-# build from the PyTorch index. Windows and macOS use PyPI. The script
-# pytorch_test_cuda.py installs its own CUDA build
-torch = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]
+torch = { index = "pytorch-cpu" }
 
 [[tool.uv.index]]
 name = "pytorch-cpu"
